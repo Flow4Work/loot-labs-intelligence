@@ -70,7 +70,7 @@ export default function Workspace({initialLang='en',initialWorkspace=null,needsS
  useEffect(()=>{if(section==='settings')router.replace('/');},[section,router]);
  /* The Growth Research links live in a collapsed menu, so they only reach the viewport once it opens. Warm them on
   * mount too: in production the router then serves every sidebar destination from cache instead of a server round trip. */
- useEffect(()=>{for(const [key] of growthTabs)router.prefetch('/market-research/'+key);},[router]);
+ useEffect(()=>{for(const [key] of growthTabs)router.prefetch('/market-research/'+key,{kind:'full'});},[router]);
  const isPublic=section==='shared', isJoining=section==='join';
  const [lang,setLanguage]=useState<Lang>(()=>shellMemory.lang??initialLang),[data,setData]=useState<WorkspaceData|null>(()=>initialWorkspace??cachedWorkspace),[error,setError]=useState(initialError),[modal,setModal]=useState<Modal|null>(null),[mobile,setMobile]=useState(false),[notice,setNotice]=useState('');
  const [researchExpanded,setResearchExpanded]=useState<{path:string;open:boolean}|null>(null);
