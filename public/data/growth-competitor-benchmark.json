@@ -1,0 +1,163 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Loot Labs",
+      "domain": "lootlabs.xyz",
+      "visits": 1750000,
+      "mom": -13.66,
+      "search": 5.2,
+      "direct": 52.2,
+      "source": "https://vaneform.com/e/boxed-gg",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Whatnot",
+      "domain": "whatnot.com",
+      "visits": 28400000,
+      "mom": 12.55,
+      "search": 14.2,
+      "direct": 58,
+      "source": "https://vaneform.com/e/whatnot-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Live shopping/auction app for cards, collectibles and fashion; the largest card-selling marketplace and the default comparison for BOXED creator/influencer growth."
+    },
+    {
+      "name": "Fanatics Collect",
+      "domain": "fanaticscollect.com",
+      "visits": 2520000,
+      "mom": -13.4,
+      "search": 14.1,
+      "direct": 48.5,
+      "source": "https://vaneform.com/e/fanaticscollect-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Graded-card marketplace and auction house (formerly PWCC) under Fanatics; competing for the same graded sports-card buyers."
+    },
+    {
+      "name": "Collectr",
+      "domain": "getcollectr.com",
+      "visits": 2470000,
+      "mom": -10.38,
+      "search": 23.5,
+      "direct": 64.5,
+      "source": "https://vaneform.com/e/getcollectr-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Portfolio tracker and price-guide app for TCG collectors (catalog, scan, trade analyzer, price guide) - owns the collector's collection, not the ripping."
+    },
+    {
+      "name": "Arena Club",
+      "domain": "arenaclub.com",
+      "visits": 1810000,
+      "mom": 10.66,
+      "search": 5.3,
+      "direct": 19.3,
+      "source": "https://vaneform.com/e/arenaclub-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Digital pack opening plus graded card marketplace and vault (slab cases); very close product match to BOXED."
+    },
+    {
+      "name": "Goldin",
+      "domain": "goldin.co",
+      "visits": 1240000,
+      "mom": 23.91,
+      "search": 15.9,
+      "direct": 53.4,
+      "source": "https://vaneform.com/e/goldin-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Collectibles auction house for high-end trading cards and memorabilia."
+    },
+    {
+      "name": "Card Ladder",
+      "domain": "cardladder.com",
+      "visits": 1160000,
+      "mom": -7.27,
+      "search": 10.1,
+      "direct": 81.5,
+      "source": "https://vaneform.com/e/cardladder-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Card pricing and sales-data analytics subscription used by collectors to value cards."
+    },
+    {
+      "name": "Courtyard",
+      "domain": "courtyard.io",
+      "visits": 486900,
+      "mom": -13.15,
+      "search": 14.6,
+      "direct": 62.9,
+      "source": "https://vaneform.com/e/courtyard-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Digital packs containing physical, vaulted, insured cards that can be redeemed or traded."
+    },
+    {
+      "name": "Pullbox",
+      "domain": "pullbox.gg",
+      "visits": 391730,
+      "mom": -19,
+      "search": 5,
+      "direct": 76.1,
+      "source": "https://vaneform.com/e/pullbox-gg",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Digital pack-opening site for TCG and sports cards; a direct clone-category rival."
+    },
+    {
+      "name": "Alt",
+      "domain": "alt.xyz",
+      "visits": 387700,
+      "mom": -26.21,
+      "search": 9.7,
+      "direct": 78.8,
+      "source": "https://vaneform.com/e/alt-xyz",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Vaulted marketplace for graded cards (auctions, fixed-price exchange, loans against cards)."
+    },
+    {
+      "name": "TCGplayer",
+      "domain": "tcgplayer.com",
+      "visits": 32590000,
+      "mom": -7.03,
+      "search": 28.3,
+      "direct": 45.5,
+      "source": "https://vaneform.com/e/tcgplayer-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "TCG singles and sealed marketplace; the default place collectors buy raw cards, and BOXED sources single stock from the same ecosystem."
+    },
+    {
+      "name": "eBay",
+      "domain": "ebay.com",
+      "visits": 619700000,
+      "mom": -1.9,
+      "search": 28.5,
+      "direct": 44.8,
+      "source": "https://vaneform.com/e/ebay-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "General marketplace whose trading-card category is the benchmark secondary market for both raw and graded cards."
+    },
+    {
+      "name": "Topps",
+      "domain": "topps.com",
+      "visits": 6610000,
+      "mom": -5.22,
+      "search": 32.7,
+      "direct": 50.6,
+      "source": "https://vaneform.com/e/topps-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Official trading-card manufacturer (Topps Chrome, sports and entertainment cards); sells sealed product direct and runs its own digital collectibles."
+    }
+  ]
+}

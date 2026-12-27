@@ -1,0 +1,2384 @@
+{
+  "proposals": [
+    {
+      "id": "support-tracker",
+      "topic": {
+        "en": "Support tickets",
+        "ko": "문의 처리"
+      },
+      "title": {
+        "en": "See where your ticket is and when",
+        "ko": "문의 진행과 답변 시한 보여주기"
+      },
+      "problem": {
+        "en": "A ticket waits days with no sign of progress, so a worried player posts a one-star review first.",
+        "ko": "문의가 언제 답을 받을지 안 보여서, 불안한 유저가 먼저 별점 1점 후기를 남깁니다."
+      },
+      "feature": {
+        "en": "Every ticket shows its stage, the time left to the promise and a button for a person.",
+        "ko": "문의마다 단계와 약속한 답변까지 남은 시간, 상담원 요청 버튼을 보여줍니다."
+      },
+      "how": [
+        {
+          "en": "A ticket opens with a stage: received, with a person, answered.",
+          "ko": "문의를 열면 접수·담당자 확인·답변 중 어느 단계인지 보입니다."
+        },
+        {
+          "en": "A timer shows the promised reply time and what happens if it passes.",
+          "ko": "약속한 답변 시한과 지나면 어떻게 되는지 타이머로 보여줍니다."
+        },
+        {
+          "en": "One tap asks for a person and passes the full thread along.",
+          "ko": "버튼 한 번으로 상담원을 요청하고 대화 전체를 함께 넘깁니다."
+        }
+      ],
+      "flow": {
+        "en": "Send ticket → Stage and timer → Reply or a person",
+        "ko": "문의 접수 → 단계·남은 시간 → 답변 또는 상담원 연결"
+      },
+      "success": {
+        "en": "Tickets answered on time",
+        "ko": "제때 답변된 문의"
+      },
+      "validation": {
+        "en": "Tracker A/B · 3 weeks",
+        "ko": "문의 추적 A/B · 3주"
+      },
+      "planTask": {
+        "id": "pm-support-tracker",
+        "en": "Ship the ticket tracker with a reply-time promise",
+        "ko": "답변 시한이 보이는 문의 추적 출시",
+        "kind": "building",
+        "phase": 2,
+        "start": 18,
+        "end": 32,
+        "stepsEn": [
+          "Add stage, timer and a person button to the help ticket page.",
+          "Post the reply-time promise and the missed-reply steps on the help centre."
+        ],
+        "stepsKo": [
+          "문의 페이지에 단계·타이머·상담원 버튼을 붙입니다.",
+          "답변 시한 약속과 초과 시 절차를 헬프센터에 올립니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "See where a ticket is and when",
+          "ko": "문의 진행·답변 시한 표시"
+        },
+        "problem": {
+          "en": "Tickets wait days with no sign of progress.",
+          "ko": "문의가 며칠째 진행이 안 보입니다."
+        },
+        "opportunity": {
+          "en": "Each ticket shows its stage, a timer and a person button.",
+          "ko": "문의마다 단계·타이머·상담원 버튼을 보여줍니다."
+        },
+        "detail": {
+          "en": "On Trustpilot, a player said a human reply took three days. With a stage, a reply timer and a person button on every ticket, they can see where it stands.",
+          "ko": "트러스트파일럿에서 사람 답변까지 사흘 걸렸다는 후기가 있었습니다. 이에 따라, 문의마다 단계와 답변 타이머를 보여주는 해결책을 통해 언제 답을 받는지 알 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "Packs.com",
+          "domain": "packs.com",
+          "logo": ""
+        },
+        {
+          "name": "Drip",
+          "domain": "dripshop.live",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Every ticket has a clock",
+            "ko": "모든 문의에 시계를"
+          },
+          "sub": {
+            "en": "what the ticket shows",
+            "ko": "문의에 보이는 것"
+          },
+          "activity": {
+            "en": "A ticket shows its stage and the time left to the promised reply, with one tap to a person.",
+            "ko": "문의가 지금 어느 단계이고 약속한 답변까지 얼마 남았는지, 상담원 요청 버튼과 함께 보여줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "stage",
+            "name": {
+              "en": "Stage steps",
+              "ko": "진행 단계"
+            },
+            "activity": {
+              "en": "Received, with a person, answered, closed.",
+              "ko": "접수, 담당자, 답변, 종료를 보여줍니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "timer",
+            "name": {
+              "en": "Reply timer",
+              "ko": "답변 타이머"
+            },
+            "activity": {
+              "en": "Counts down the promised reply time and flags a miss.",
+              "ko": "약속한 답변 시한을 세고 지나면 표시합니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "human",
+            "name": {
+              "en": "Ask for a person",
+              "ko": "상담원 요청"
+            },
+            "activity": {
+              "en": "Passes the full thread to a human in one tap.",
+              "ko": "버튼 한 번으로 대화 전체를 상담원에게 넘깁니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Tickets show stage, reply timer and a person button.",
+              "ko": "문의마다 단계·답변 타이머·상담원 버튼을 보여줍니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Stage · timer · person",
+              "ko": "단계 · 타이머 · 상담원"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Ticket tracker",
+              "ko": "문의 추적"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Stage steps on every ticket",
+                  "ko": "모든 문의에 진행 단계"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Reply timer and miss notice",
+                  "ko": "답변 타이머·초과 안내"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-tap person button",
+                  "ko": "버튼 한 번 상담원 요청"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · public reply-time record",
+                  "ko": "나중 · 공개 답변 시간 기록"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Do tracked tickets get answered on time more often?",
+              "ko": "추적 문의가 제때 답을 더 자주 받나요?"
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Tickets answered on time",
+              "ko": "제때 답변된 문의"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Promise → on-time reply",
+              "ko": "약속 → 제때 답변"
+            },
+            "cardDesc": {
+              "en": "Share of tickets answered in time.",
+              "ko": "제때 답변받은 문의 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "On-time reply rate",
+                  "ko": "제때 답변 비율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with tickets without the tracker",
+                  "ko": "추적 없는 문의와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · tickets reopened",
+                  "ko": "가드레일 · 재오픈 문의"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on tickets for three weeks.",
+              "ko": "문의에서 3주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Tracker A/B · 3 weeks",
+              "ko": "문의 추적 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Ticket A/B",
+              "ko": "문의 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, all ticket types.",
+              "ko": "3주, 모든 문의 유형."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show the tracker to half of tickets",
+                  "ko": "문의 절반에 추적 페이지 적용"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track stages, replies and misses",
+                  "ko": "단계·답변·초과 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if on-time replies beat control",
+                  "ko": "제때 답변이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Timer makes late replies look bad.",
+              "ko": "타이머가 늦은 답변을 나쁘게 보이게 함."
+            },
+            "fix": {
+              "en": "Show the new time and the escalation.",
+              "ko": "새 시한과 처리 절차를 함께 보여줍니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "More tickets ask for a person.",
+              "ko": "상담원 요청이 늘 수 있음."
+            },
+            "fix": {
+              "en": "Route only after the help article fails.",
+              "ko": "도움말로 안 될 때만 연결합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A ticket shows its stage and the time left to the promised reply, and one tap brings a person into the thread.",
+          "ko": "문의가 어느 단계이고 약속한 답변까지 얼마나 남았는지 보여주고, 버튼 한 번으로 상담원이 대화에 합류합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Send a ticket",
+              "ko": "문의 접수"
+            },
+            "description": {
+              "en": "The help form or chat creates a ticket with a number and the promise for this ticket type.",
+              "ko": "도움말 양식이나 채팅으로 문의 번호와 이 문의 유형의 답변 시한이 정해진 티켓이 생깁니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Watch the stage and timer",
+              "ko": "단계·타이머 확인"
+            },
+            "description": {
+              "en": "The ticket page shows received, with a person or answered, and a timer counting down to the promised reply.",
+              "ko": "문의 페이지에 접수·담당자 확인·답변 중 어느 단계인지와 약속 시한까지 남은 시간을 보여줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Reply on time or a person joins",
+              "ko": "제때 답변 또는 상담원 합류"
+            },
+            "description": {
+              "en": "If the timer passes or the player taps Ask for a person, the full thread goes to an agent who replies in the same ticket.",
+              "ko": "타이머가 지나거나 상담원 요청을 누르면 대화 전체가 담당자에게 넘어가 같은 문의에서 답변합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "ticket",
+            "type": "action",
+            "label": {
+              "en": "Send a ticket",
+              "ko": "문의 접수"
+            },
+            "note": {
+              "en": "Form or chat",
+              "ko": "양식 또는 채팅"
+            },
+            "x": 61,
+            "y": 0,
+            "w": 200,
+            "h": 42
+          },
+          {
+            "id": "status",
+            "type": "page",
+            "label": {
+              "en": "Ticket status",
+              "ko": "문의 진행"
+            },
+            "note": {
+              "en": "Stage + timer",
+              "ko": "단계 + 타이머"
+            },
+            "x": 26,
+            "y": 82,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_due",
+            "type": "logic",
+            "label": {
+              "en": "Replied in time?",
+              "ko": "제때 답변?"
+            },
+            "note": {
+              "en": "Timer runs",
+              "ko": "타이머 작동"
+            },
+            "x": 55,
+            "y": 190,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "answer",
+            "type": "page",
+            "label": {
+              "en": "Answer arrives",
+              "ko": "답변 도착"
+            },
+            "note": {
+              "en": "Issue solved",
+              "ko": "문제 해결"
+            },
+            "x": 26,
+            "y": 314,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "late",
+            "type": "page",
+            "label": {
+              "en": "Promise missed",
+              "ko": "시한 초과"
+            },
+            "note": {
+              "en": "Sent to a lead",
+              "ko": "리드에게 전달"
+            },
+            "x": 352,
+            "y": 198,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "timer",
+            "type": "automation",
+            "label": {
+              "en": "Reply timer",
+              "ko": "답변 타이머"
+            },
+            "note": {
+              "en": "Checks hourly",
+              "ko": "매시간 확인"
+            },
+            "x": 352,
+            "y": 315,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "ticket",
+            "to": "status"
+          },
+          {
+            "from": "status",
+            "to": "q_due"
+          },
+          {
+            "from": "q_due",
+            "to": "answer",
+            "mark": "yes"
+          },
+          {
+            "from": "q_due",
+            "to": "late",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "answer",
+            "to": "timer",
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Tickets answered on time",
+            "ko": "제때 답변된 문의"
+          },
+          "activity": {
+            "en": "See how many tickets get an answer inside the promise.",
+            "ko": "문의 중 약속 시간 안에 답을 받은 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Ticket stages and replies",
+              "ko": "문의 단계·답변 기록"
+            },
+            "activity": {
+              "en": "Record each stage change and reply.",
+              "ko": "단계 변화와 답변을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Tracker A/B",
+              "ko": "문의 추적 A/B 비교"
+            },
+            "activity": {
+              "en": "Split tickets into tracker and plain for three weeks.",
+              "ko": "문의를 추적 있음·없음으로 나눠 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Daily support read",
+              "ko": "일일 상담 리포트"
+            },
+            "activity": {
+              "en": "Post open tickets and misses to Slack each morning.",
+              "ko": "매일 아침 미답변 문의와 시한 초과를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Reply-time email",
+              "ko": "답변 시간 메일"
+            },
+            "activity": {
+              "en": "Email the support lead the weekly miss list.",
+              "ko": "시한 초과 목록을 매주 상담 리드에게 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Weekly support review",
+              "ko": "주간 상담 리뷰"
+            },
+            "activity": {
+              "en": "Book the weekly support review on Google Calendar.",
+              "ko": "주간 상담 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "human-handoff",
+      "topic": {
+        "en": "Help answers",
+        "ko": "도움말 답변"
+      },
+      "title": {
+        "en": "Help-centre answers with a person",
+        "ko": "도움말 답변, 필요하면 사람 연결"
+      },
+      "problem": {
+        "en": "Support takes days to reach a person, and one AI reply turned out to be wrong.",
+        "ko": "사람 답변까지 사흘 걸리고 AI 답변은 틀린 정보였다고 정정됐습니다."
+      },
+      "feature": {
+        "en": "The chat answers from help-centre articles with the source, and hands to a person when unsure.",
+        "ko": "헬프센터 문서에서만 근거와 출처를 함께 답하고, 확실하지 않으면 상담원에게 넘깁니다."
+      },
+      "how": [
+        {
+          "en": "The chat searches the help centre and answers with the article link.",
+          "ko": "채팅이 헬프센터를 찾아 문서 링크와 함께 답합니다."
+        },
+        {
+          "en": "If the question repeats or the player asks, it offers a person.",
+          "ko": "질문이 반복되거나 상담원을 찾으면 사람 연결을 제안합니다."
+        },
+        {
+          "en": "The handoff carries the whole chat so the player need not repeat it.",
+          "ko": "연결할 때 대화 전체를 넘겨 같은 얘기를 다시 하지 않게 합니다."
+        }
+      ],
+      "flow": {
+        "en": "Ask in chat → Help article answer → Person if unsure",
+        "ko": "채팅 질문 → 도움말 답변 → 확실치 않으면 상담원"
+      },
+      "success": {
+        "en": "Solved without a person",
+        "ko": "상담원 없이 해결"
+      },
+      "validation": {
+        "en": "Chat A/B · 3 weeks",
+        "ko": "채팅 A/B · 3주"
+      },
+      "planTask": {
+        "id": "pm-human-handoff",
+        "en": "Ship help-centre answers with a person handoff",
+        "ko": "도움말 답변과 상담원 연결 출시",
+        "kind": "building",
+        "phase": 2,
+        "start": 20,
+        "end": 36,
+        "stepsEn": [
+          "Ground the chat assistant in help-centre articles and show each source.",
+          "Add the handoff with a full transcript and the escalation signals."
+        ],
+        "stepsKo": [
+          "채팅 도움봇을 헬프센터 문서에 연결하고 출처를 표시합니다.",
+          "대화 전체를 넘기는 상담원 연결과 전환 조건을 붙입니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Help answers with a source",
+          "ko": "출처 있는 도움말 답변"
+        },
+        "problem": {
+          "en": "A human reply takes days and one AI reply was wrong.",
+          "ko": "사람 답변은 사흘, AI 답변은 틀렸습니다."
+        },
+        "opportunity": {
+          "en": "Answers cite the article, or hand to a person.",
+          "ko": "문서 근거를 밝히거나 상담원에게 넘깁니다."
+        },
+        "detail": {
+          "en": "On Trustpilot, a player said a human reply took three days and one AI answer was wrong. With answers that cite the article, they can trust the reply.",
+          "ko": "트러스트파일럿에서 사람 답변은 사흘 걸리고 AI 답변은 틀렸다는 후기가 있었습니다. 이에 따라, 근거 문서를 밝히거나 상담원에게 넘기는 해결책을 통해 한 번에 정확히 해결할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Intercom Fin",
+          "domain": "intercom.com",
+          "logo": ""
+        },
+        {
+          "name": "Zendesk",
+          "domain": "zendesk.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Right answer, or a real person",
+            "ko": "맞는 답 아니면 사람"
+          },
+          "sub": {
+            "en": "what the chat does",
+            "ko": "채팅이 하는 일"
+          },
+          "activity": {
+            "en": "The chat answers from help-centre articles with the link, and calls a person when the question is unclear.",
+            "ko": "채팅이 헬프센터 문서를 근거로 링크와 함께 답하고, 애매하면 상담원을 부릅니다."
+          }
+        },
+        "children": [
+          {
+            "id": "grounded",
+            "name": {
+              "en": "Answers from the help centre",
+              "ko": "헬프센터 근거 답변"
+            },
+            "activity": {
+              "en": "Uses only help-centre articles and shows the link.",
+              "ko": "헬프센터 문서만 사용하고 링크를 보여줍니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "triggers",
+            "name": {
+              "en": "Signals to call a person",
+              "ko": "상담원 호출 신호"
+            },
+            "activity": {
+              "en": "A repeat, a request or frustration offers a person.",
+              "ko": "반복 질문·요청·불만이면 상담원을 제안합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "transcript",
+            "name": {
+              "en": "Full chat passed over",
+              "ko": "대화 전체 전달"
+            },
+            "activity": {
+              "en": "Hands the whole thread to the agent so nobody repeats.",
+              "ko": "대화 전체를 상담원에게 넘겨 반복을 없앱니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "The chat answers from help articles or hands to a person.",
+              "ko": "채팅이 헬프센터 문서로 답하거나 상담원에게 넘깁니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Article cite · handoff",
+              "ko": "문서 근거 · 상담원 연결"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Grounded chat",
+              "ko": "근거 있는 채팅"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Answers only from help-centre articles",
+                  "ko": "헬프센터 문서만으로 답변"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Article link with every answer",
+                  "ko": "모든 답변에 문서 링크"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Handoff with the full transcript",
+                  "ko": "대화 전체를 넘기는 상담원 연결"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · answer ratings",
+                  "ko": "나중 · 답변 만족도 평가"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Do more chats end solved without a person?",
+              "ko": "상담원 없이 끝나는 채팅이 늘어날까요?"
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Solved without a person",
+              "ko": "상담원 없이 해결"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Chat → solved in chat",
+              "ko": "채팅 → 무상담 해결"
+            },
+            "cardDesc": {
+              "en": "Share of chats closed without a person.",
+              "ko": "상담원 없이 끝난 채팅 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Solved-without-person rate",
+                  "ko": "무상담 해결률"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with the plain chat bot",
+                  "ko": "일반 챗봇과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · wrong answers reported",
+                  "ko": "가드레일 · 오답 신고 수"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on chats for three weeks.",
+              "ko": "채팅에서 3주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Chat A/B · 3 weeks",
+              "ko": "채팅 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Chat A/B",
+              "ko": "채팅 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, all chat topics.",
+              "ko": "3주, 모든 채팅 주제."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Give half of chats the grounded bot",
+                  "ko": "채팅 절반에 근거형 봇 적용"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track answers, handoffs and corrections",
+                  "ko": "답변·연결·정정 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if solved rate beats control",
+                  "ko": "무상담 해결률이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Sure answers may miss context.",
+              "ko": "자신만만한 답이 맥락을 놓칠 수 있음."
+            },
+            "fix": {
+              "en": "Cite the article and offer a person.",
+              "ko": "문서를 밝히고 상담원을 함께 제안합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "More chats escalate to a person.",
+              "ko": "상담원 연결이 늘 수 있음."
+            },
+            "fix": {
+              "en": "Escalate only on the agreed signals.",
+              "ko": "정한 신호에서만 연결합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "The chat answers from a help-centre article and shows the link; when the question repeats or the player asks, a person takes over with the whole chat.",
+          "ko": "채팅이 헬프센터 문서를 근거로 링크와 함께 답하고, 질문이 반복되거나 상담원을 찾으면 대화 전체를 넘겨받습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Ask in chat",
+              "ko": "채팅으로 질문"
+            },
+            "description": {
+              "en": "The player types a question in the support chat, from the app or the website.",
+              "ko": "플레이어가 앱이나 웹의 상담 채팅에 질문을 입력합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "An answer with its article",
+              "ko": "문서와 함께 답변"
+            },
+            "description": {
+              "en": "The chat finds the matching help-centre article and answers with a short quote and the link.",
+              "ko": "채팅이 맞는 헬프센터 문서를 찾아 짧은 인용과 링크로 답합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "A person takes over",
+              "ko": "상담원이 이어받기"
+            },
+            "description": {
+              "en": "If the question repeats, seems frustrated or asks for a person, the chat hands over and passes the whole transcript.",
+              "ko": "질문이 반복되거나 답답해하거나 상담원을 찾으면 대화 전체를 전달하며 넘깁니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "ask",
+            "type": "action",
+            "label": {
+              "en": "Ask in chat",
+              "ko": "채팅 질문"
+            },
+            "note": {
+              "en": "App or web",
+              "ko": "앱 또는 웹"
+            },
+            "x": 61,
+            "y": 0,
+            "w": 200,
+            "h": 42
+          },
+          {
+            "id": "q_match",
+            "type": "logic",
+            "label": {
+              "en": "Article matches?",
+              "ko": "문서 일치?"
+            },
+            "note": {
+              "en": "Help centre search",
+              "ko": "헬프센터 검색"
+            },
+            "x": 55,
+            "y": 82,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "bot",
+            "type": "page",
+            "label": {
+              "en": "Answer with the link",
+              "ko": "링크와 함께 답변"
+            },
+            "note": {
+              "en": "Quote + article",
+              "ko": "인용 + 문서"
+            },
+            "x": 26,
+            "y": 206,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "solved",
+            "type": "page",
+            "label": {
+              "en": "Solved in chat",
+              "ko": "채팅에서 해결"
+            },
+            "note": {
+              "en": "No ticket needed",
+              "ko": "문의 불필요"
+            },
+            "x": 26,
+            "y": 314,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "human",
+            "type": "page",
+            "label": {
+              "en": "Hand to a person",
+              "ko": "상담원 연결"
+            },
+            "note": {
+              "en": "Full transcript",
+              "ko": "대화 전체 전달"
+            },
+            "x": 352,
+            "y": 90,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "log",
+            "type": "automation",
+            "label": {
+              "en": "Chat log",
+              "ko": "채팅 기록"
+            },
+            "note": {
+              "en": "Saves the thread",
+              "ko": "대화 저장"
+            },
+            "x": 352,
+            "y": 315,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "ask",
+            "to": "q_match"
+          },
+          {
+            "from": "q_match",
+            "to": "bot",
+            "mark": "yes"
+          },
+          {
+            "from": "q_match",
+            "to": "human",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "bot",
+            "to": "solved"
+          },
+          {
+            "from": "solved",
+            "to": "log",
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Solved without a person",
+            "ko": "상담원 없이 해결"
+          },
+          "activity": {
+            "en": "See how many chats end solved without escalating.",
+            "ko": "상담원 연결 없이 해결된 채팅 비율을 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Answered or handed over",
+              "ko": "답변·상담원 연결 기록"
+            },
+            "activity": {
+              "en": "Record each chat answer and handoff.",
+              "ko": "채팅 답변과 상담원 연결을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Chat A/B",
+              "ko": "채팅 A/B 비교"
+            },
+            "activity": {
+              "en": "Split chats into grounded bot and plain bot for three weeks.",
+              "ko": "채팅을 근거형·일반형으로 나눠 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly chat read",
+              "ko": "주간 채팅 리포트"
+            },
+            "activity": {
+              "en": "Post solved-without-person rate to Slack each Monday.",
+              "ko": "매주 월요일 무상담 해결률을 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Wrong-answer digest",
+              "ko": "오답 요약 메일"
+            },
+            "activity": {
+              "en": "Email corrected answers to the team each week.",
+              "ko": "정정된 답변을 매주 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly chat review",
+              "ko": "월간 채팅 리뷰"
+            },
+            "activity": {
+              "en": "Book the monthly chat review on Google Calendar.",
+              "ko": "월간 채팅 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "value-credit",
+      "topic": {
+        "en": "Out-of-stock hits",
+        "ko": "재고 없는 당첨"
+      },
+      "title": {
+        "en": "Pay a gone hit its market value",
+        "ko": "재고 없는 당첨은 시세대로 정산"
+      },
+      "problem": {
+        "en": "When a hit is out of stock it turns into gems, so the card is worth less than the win looked.",
+        "ko": "재고 없는 당첨은 젬으로 바뀌어, 화면에 뜬 카드보다 적은 값으로 정산됩니다."
+      },
+      "feature": {
+        "en": "Each out-of-stock hit credits gems at its current market value, with the price and date shown.",
+        "ko": "재고 없는 당첨은 현재 시세만큼의 젬으로 지급하고, 시세와 날짜를 함께 보여줍니다."
+      },
+      "how": [
+        {
+          "en": "When the card is gone, look up its market value from recent sold prices.",
+          "ko": "카드가 없으면 최근 거래가로 시세를 확인합니다."
+        },
+        {
+          "en": "Show the value and its source on the hit before crediting gems.",
+          "ko": "젬을 주기 전에 시세와 출처를 당첨 화면에 보여줍니다."
+        },
+        {
+          "en": "Accept the credit, or wait for the same card to come back.",
+          "ko": "젬 정산을 받거나 같은 카드가 재입고될 때까지 기다립니다."
+        }
+      ],
+      "flow": {
+        "en": "Out-of-stock hit → Market value → Gems at that value → Accept",
+        "ko": "재고 없는 당첨 → 시세 확인 → 시세만큼 젬 → 정산"
+      },
+      "success": {
+        "en": "Repeat rip rate",
+        "ko": "재뽑기 비율"
+      },
+      "validation": {
+        "en": "Credit rule A/B · 3 weeks",
+        "ko": "정산 기준 A/B · 3주"
+      },
+      "planTask": {
+        "id": "pm-value-credit",
+        "en": "Pay out-of-stock hits at market value in gems",
+        "ko": "재고 없는 당첨을 시세대로 젬 정산",
+        "kind": "building",
+        "phase": 2,
+        "start": 22,
+        "end": 38,
+        "stepsEn": [
+          "Add a market-value lookup to the out-of-stock hit screen.",
+          "Show the price, source and date next to the gem credit."
+        ],
+        "stepsKo": [
+          "재고 없는 당첨 화면에 시세 조회를 붙입니다.",
+          "젬 정산 옆에 시세와 출처, 날짜를 표시합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Market value for a missing hit",
+          "ko": "없는 당첨은 시세대로"
+        },
+        "problem": {
+          "en": "A missing hit turns into gems worth less than the card.",
+          "ko": "재고 없는 당첨이 카드보다 적은 젬으로 바뀝니다."
+        },
+        "opportunity": {
+          "en": "The hit pays gems equal to its current market value.",
+          "ko": "당첨 카드의 현재 시세만큼 젬으로 정산합니다."
+        },
+        "detail": {
+          "en": "On Trustpilot, a player said a hit with no stock was paid in gems not the card. With gems credited at market value, they can trust the win keeps its worth.",
+          "ko": "트러스트파일럿에서 재고 없는 당첨이 같은 가치의 카드 대신 젬으로 지급됐다는 후기가 있었습니다. 이에 따라, 시세만큼 젬으로 정산하는 해결책을 통해 당첨의 가치를 지킬 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-credit-card.png",
+      "competitors": [
+        {
+          "name": "Arena Club",
+          "domain": "arenaclub.com",
+          "logo": ""
+        },
+        {
+          "name": "Courtyard",
+          "domain": "courtyard.io",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "A missing hit keeps its worth",
+            "ko": "없는 당첨도 값은 그대로"
+          },
+          "sub": {
+            "en": "how the credit is set",
+            "ko": "정산 기준"
+          },
+          "activity": {
+            "en": "When a hit is out of stock, gems are credited at the card current market value with the price shown.",
+            "ko": "당첨 카드가 없으면 현재 시세만큼 젬을 지급하고 그 시세를 함께 보여줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "price-lookup",
+            "name": {
+              "en": "Market value lookup",
+              "ko": "시세 조회"
+            },
+            "activity": {
+              "en": "Reads recent sold prices for the card and grade.",
+              "ko": "카드와 등급의 최근 거래가를 읽습니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "credit-proof",
+            "name": {
+              "en": "Price and source on the hit",
+              "ko": "당첨에 시세·출처 표시"
+            },
+            "activity": {
+              "en": "Shows the value, where it came from and the date.",
+              "ko": "시세와 출처, 날짜를 보여줍니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "wait-option",
+            "name": {
+              "en": "Wait for restock",
+              "ko": "재입고 기다리기"
+            },
+            "activity": {
+              "en": "Lets the player wait for the card instead of taking gems.",
+              "ko": "젬 대신 카드 재입고를 기다리게 합니다."
+            },
+            "icon": "retry"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Gone hits pay gems at market value, with the price shown.",
+              "ko": "없는 당첨은 시세만큼 젬으로 지급하고 시세를 표시합니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Value · source · wait",
+              "ko": "시세 · 출처 · 대기"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Market-value credit",
+              "ko": "시세 정산"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Market value on the hit screen",
+                  "ko": "당첨 화면에 시세 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Price source and date",
+                  "ko": "시세 출처와 날짜"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Wait-for-restock option",
+                  "ko": "재입고 대기 선택"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · grade-specific pricing",
+                  "ko": "나중 · 등급별 시세"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Do players rip again after a fair credit?",
+              "ko": "시세대로 정산받은 뒤 다시 뽑을까요?"
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Repeat rip rate",
+              "ko": "재뽑기 비율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Credit → next rip",
+              "ko": "정산 → 다음 뽑기"
+            },
+            "cardDesc": {
+              "en": "Share of credited players who rip again.",
+              "ko": "정산받은 사람 중 재뽑기 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Repeat rip within 14 days",
+                  "ko": "14일 내 재뽑기 비율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with the old flat credit",
+                  "ko": "기존 고정 정산과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · credit complaints",
+                  "ko": "가드레일 · 정산 불만 수"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on missing hits for three weeks.",
+              "ko": "재고 없는 당첨에서 3주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Credit rule A/B · 3 weeks",
+              "ko": "정산 기준 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Missing-hit A/B",
+              "ko": "재고 없는 당첨 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, all card tiers.",
+              "ko": "3주, 모든 카드 등급."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Give half of missing hits market value",
+                  "ko": "재고 없는 당첨 절반에 시세 정산"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track credit views and next rips",
+                  "ko": "정산 조회·재뽑기 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if repeat rips beat control",
+                  "ko": "재뽑기 비율이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Price sources disagree on value.",
+              "ko": "시세 출처마다 값이 다를 수 있음."
+            },
+            "fix": {
+              "en": "Name one source and show the date.",
+              "ko": "출처 하나를 정해 날짜와 함께 보여줍니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Payouts may cost more than before.",
+              "ko": "기존보다 정산 비용이 커질 수 있음."
+            },
+            "fix": {
+              "en": "Test on one top-hit tier first.",
+              "ko": "최상위 등급 한 곳에서 먼저 실험합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 326,
+        "outcome": {
+          "en": "When the hit is out of stock, the player sees the card current market value and gets that value in gems, or can wait for the card to return.",
+          "ko": "당첨 카드가 없으면 현재 시세와 출처를 보여주고 그 값만큼 젬으로 정산하거나, 카드 재입고를 기다릴 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Hit revealed, card out",
+              "ko": "당첨 공개, 카드 없음"
+            },
+            "description": {
+              "en": "The hit screen shows the card, then says it is out of stock in the box that was opened.",
+              "ko": "당첨 화면에 카드가 뜬 뒤, 연 박스에 그 카드가 없다고 알려줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Show the market value",
+              "ko": "시세 보여주기"
+            },
+            "description": {
+              "en": "A price lookup finds recent sold prices and shows the value with its source and date.",
+              "ko": "시세 조회로 최근 거래가를 찾아 출처·날짜와 함께 보여줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Credit that value or wait",
+              "ko": "시세대로 정산 또는 대기"
+            },
+            "description": {
+              "en": "The player accepts gems equal to that value, or waits for the card to be restocked.",
+              "ko": "그 값만큼의 젬을 받거나, 카드가 재입고될 때까지 기다립니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "hit",
+            "type": "page",
+            "label": {
+              "en": "Hit revealed",
+              "ko": "당첨 공개"
+            },
+            "note": {
+              "en": "Card name and grade",
+              "ko": "카드·등급 표시"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_stock",
+            "type": "logic",
+            "label": {
+              "en": "Still in stock?",
+              "ko": "재고 있음?"
+            },
+            "note": {
+              "en": "Checked live",
+              "ko": "실시간 확인"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "instock",
+            "type": "page",
+            "label": {
+              "en": "Card to inventory",
+              "ko": "카드 보관함행"
+            },
+            "note": {
+              "en": "Ship, keep or sell",
+              "ko": "배송·보관·판매"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "lookup",
+            "type": "automation",
+            "label": {
+              "en": "Market value lookup",
+              "ko": "시세 조회"
+            },
+            "note": {
+              "en": "Recent sold prices",
+              "ko": "최근 거래가"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "credit",
+            "type": "page",
+            "label": {
+              "en": "Gems at market value",
+              "ko": "시세만큼 젬"
+            },
+            "note": {
+              "en": "Price + source",
+              "ko": "시세 + 출처"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "accept",
+            "type": "action",
+            "label": {
+              "en": "Accept credit",
+              "ko": "정산 받기"
+            },
+            "note": {
+              "en": "Gems added",
+              "ko": "젬 지급"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          }
+        ],
+        "edges": [
+          {
+            "from": "hit",
+            "to": "q_stock"
+          },
+          {
+            "from": "lookup",
+            "to": "credit",
+            "tone": "sync"
+          },
+          {
+            "from": "q_stock",
+            "to": "instock",
+            "mark": "yes"
+          },
+          {
+            "from": "q_stock",
+            "to": "credit",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "credit",
+            "to": "accept"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Repeat rip rate",
+            "ko": "재뽑기 비율"
+          },
+          "activity": {
+            "en": "See whether fair credit for a missing hit brings players back to rip again.",
+            "ko": "없는 당첨을 시세대로 정산하면 다시 뽑는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Credit screen and next rip",
+              "ko": "정산 화면·재뽑기 기록"
+            },
+            "activity": {
+              "en": "Record each credit shown and the next rip.",
+              "ko": "정산 안내와 다음 뽑기를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Credit rule A/B",
+              "ko": "정산 기준 A/B 비교"
+            },
+            "activity": {
+              "en": "Split missing hits into market value and flat rate for three weeks.",
+              "ko": "재고 없는 당첨을 시세 정산·고정률로 나눠 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly credit read",
+              "ko": "주간 정산 리포트"
+            },
+            "activity": {
+              "en": "Post credits and repeat rips to Slack each Monday.",
+              "ko": "매주 월요일 정산과 재뽑기를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Credit complaint digest",
+              "ko": "정산 불만 요약 메일"
+            },
+            "activity": {
+              "en": "Email new credit complaints to the team each week.",
+              "ko": "정산 관련 새 불만을 매주 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly credit review",
+              "ko": "월간 정산 리뷰"
+            },
+            "activity": {
+              "en": "Book the monthly credit review on Google Calendar.",
+              "ko": "월간 정산 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "live-stock",
+      "topic": {
+        "en": "Live stock",
+        "ko": "실시간 재고"
+      },
+      "title": {
+        "en": "Show how many chase cards are left",
+        "ko": "남은 최고 등급 카드 수 보여주기"
+      },
+      "problem": {
+        "en": "Players cannot tell if a box still holds the hits it advertises, so a gem payout feels like bait.",
+        "ko": "박스에 광고한 최고 등급 카드가 남았는지 알 수 없어, 젬 정산이 속임수처럼 느껴집니다."
+      },
+      "feature": {
+        "en": "Each box page shows how many top hits are left and closes the box when the last one is pulled.",
+        "ko": "박스마다 최고 등급 카드가 몇 장 남았는지 보여주고, 마지막 한 장이 나오면 판매를 닫습니다."
+      },
+      "how": [
+        {
+          "en": "Show a live count of each top hit left on the box page.",
+          "ko": "박스 페이지에 최고 등급 카드별 남은 수를 실시간으로 보여줍니다."
+        },
+        {
+          "en": "Update the count the moment a card is pulled from any box.",
+          "ko": "어느 박스에서든 카드가 나오는 즉시 남은 수를 줄입니다."
+        },
+        {
+          "en": "When the last one is gone, close the box instead of leaving it on sale.",
+          "ko": "마지막 한 장이 나가면 판매를 계속 두지 않고 박스를 닫습니다."
+        }
+      ],
+      "flow": {
+        "en": "Box page → Hits left shown → Rip until closed",
+        "ko": "박스 페이지 → 남은 수 표시 → 소진되면 판매 종료"
+      },
+      "success": {
+        "en": "Box sell-through rate",
+        "ko": "박스 완판율"
+      },
+      "validation": {
+        "en": "Live count A/B · 3 weeks",
+        "ko": "재고 표시 A/B · 3주"
+      },
+      "planTask": {
+        "id": "pm-live-stock",
+        "en": "Show live counts of chase cards on every box",
+        "ko": "박스마다 희귀 카드 남은 수 표시",
+        "kind": "building",
+        "phase": 2,
+        "start": 24,
+        "end": 40,
+        "stepsEn": [
+          "Add a live count of top hits to the odds table on each box page.",
+          "Close the box automatically when the last counted card is pulled."
+        ],
+        "stepsKo": [
+          "박스 페이지 확률표에 최고 등급 카드 남은 수를 붙입니다.",
+          "센 카드가 마지막까지 나가면 박스를 자동으로 닫습니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Live count of chase cards left",
+          "ko": "남은 희귀 카드 수 표시"
+        },
+        "problem": {
+          "en": "Boxes do not show whether the top hits are still inside.",
+          "ko": "박스에 최고 등급 카드가 남았는지 안 보입니다."
+        },
+        "opportunity": {
+          "en": "Each box shows hits left and closes when gone.",
+          "ko": "남은 카드 수를 보여주고, 없으면 판매를 닫습니다."
+        },
+        "detail": {
+          "en": "On Trustpilot, a player said a hit with no stock paid gems instead of the card. With a live count of top hits, they can see what is still inside.",
+          "ko": "재고 없는 당첨이 카드 대신 젬으로 지급됐다는 후기가 있었습니다. 이에 따라, 박스마다 남은 최고 등급 카드 수를 보여주는 해결책을 통해 열기 전에 재고를 확인할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-entry-alert.svg",
+      "competitors": [
+        {
+          "name": "Courtyard",
+          "domain": "courtyard.io",
+          "logo": ""
+        },
+        {
+          "name": "Arena Club",
+          "domain": "arenaclub.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "What is left is on the page",
+            "ko": "남은 것은 페이지에"
+          },
+          "sub": {
+            "en": "what the box shows",
+            "ko": "박스에 보이는 것"
+          },
+          "activity": {
+            "en": "Every box page shows how many of each top hit are left and closes the box once the last one is pulled.",
+            "ko": "모든 박스 페이지에 최고 등급 카드별 남은 수를 보여주고, 마지막 카드가 나오면 박스를 닫습니다."
+          }
+        },
+        "children": [
+          {
+            "id": "live-count",
+            "name": {
+              "en": "Live count per box",
+              "ko": "박스별 남은 수"
+            },
+            "activity": {
+              "en": "Shows how many of each top hit are still inside.",
+              "ko": "최고 등급 카드별 남은 수를 보여줍니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "auto-close",
+            "name": {
+              "en": "Auto-close the box",
+              "ko": "박스 자동 닫기"
+            },
+            "activity": {
+              "en": "Closes sales when the last counted card is pulled.",
+              "ko": "센 카드가 나가면 판매를 닫습니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "restock-note",
+            "name": {
+              "en": "Restock note",
+              "ko": "재입고 안내"
+            },
+            "activity": {
+              "en": "Posts when the box returns with new stock.",
+              "ko": "새 재고로 박스가 돌아오면 알립니다."
+            },
+            "icon": "send"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Each box shows top hits left and closes when gone.",
+              "ko": "박스마다 남은 최고 등급 카드를 보여주고, 소진되면 닫습니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Live count · auto-close",
+              "ko": "남은 수 · 자동 닫기"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Live stock count",
+              "ko": "실시간 재고"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Live count of each top hit",
+                  "ko": "최고 등급 카드별 남은 수"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Count drops on every pull",
+                  "ko": "뽑을 때마다 수 갱신"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Close the box when the last is pulled",
+                  "ko": "마지막 카드 소진 시 판매 종료"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · restock alerts for players",
+                  "ko": "나중 · 유저 재입고 알림"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Do boxes sell out more fairly when the count is shown?",
+              "ko": "남은 수를 보여주면 박스가 더 공정하게 완판될까요?"
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Box sell-through rate",
+              "ko": "박스 완판율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Count view → box sell-out",
+              "ko": "재고 조회 → 완판"
+            },
+            "cardDesc": {
+              "en": "Share of boxes sold out before closing.",
+              "ko": "종료 전에 팔린 박스 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Box sell-through rate",
+                  "ko": "박스 완판율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with boxes without a count",
+                  "ko": "재고 표시 없는 박스와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · early-closed box complaints",
+                  "ko": "가드레일 · 조기 종료 불만"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on boxes for three weeks.",
+              "ko": "박스에서 3주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Live count A/B · 3 weeks",
+              "ko": "재고 표시 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Box A/B",
+              "ko": "박스 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, all box tiers.",
+              "ko": "3주, 모든 박스 등급."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show the count on half of the boxes",
+                  "ko": "박스 절반에 남은 수 표시"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track count views, pulls and closures",
+                  "ko": "재고 조회·뽑기·종료 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if sell-through beats control",
+                  "ko": "완판율이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Low counts scare players off.",
+              "ko": "남은 수가 적으면 유저가 꺼릴 수 있음."
+            },
+            "fix": {
+              "en": "Show the restock date beside the count.",
+              "ko": "남은 수 옆에 재입고 날짜를 표시합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Counts fall behind live pulls.",
+              "ko": "실시간 뽑기를 수가 못 따라갈 수 있음."
+            },
+            "fix": {
+              "en": "Update the count on every pull event.",
+              "ko": "뽑기 이벤트마다 수를 갱신합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "Each box page shows how many top hits are still inside, and the box closes for sale once the last one is pulled.",
+          "ko": "박스 페이지에 최고 등급 카드가 몇 장 남았는지 보여주고, 마지막 한 장이 나오면 판매를 닫습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "See what is still inside",
+              "ko": "남은 카드 확인"
+            },
+            "description": {
+              "en": "The box page lists each top hit and a live count of how many are left in stock.",
+              "ko": "박스 페이지에 최고 등급 카드와 남은 수를 실시간으로 적습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Rip while the count is live",
+              "ko": "남은 수 보며 뽑기"
+            },
+            "description": {
+              "en": "The player opens the box; each pull lowers the count for that card on every box page.",
+              "ko": "박스를 열 때마다 그 카드의 남은 수가 모든 박스 페이지에서 줄어듭니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Close the box when it is gone",
+              "ko": "소진되면 박스 닫기"
+            },
+            "description": {
+              "en": "When the last counted card is pulled, the box closes and shows the restock date instead of selling more.",
+              "ko": "마지막 카드까지 나오면 박스가 닫히고 판매 대신 재입고 날짜를 보여줍니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "page",
+            "type": "page",
+            "label": {
+              "en": "Box page",
+              "ko": "박스 페이지"
+            },
+            "note": {
+              "en": "Hits left shown",
+              "ko": "남은 수 표시"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_left",
+            "type": "logic",
+            "label": {
+              "en": "Top hit left?",
+              "ko": "최고 카드 남음?"
+            },
+            "note": {
+              "en": "Live count",
+              "ko": "실시간 재고"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "open",
+            "type": "action",
+            "label": {
+              "en": "Rip the box",
+              "ko": "박스 열기"
+            },
+            "note": {
+              "en": "Count shown before",
+              "ko": "열기 전 수 표시"
+            },
+            "x": 61,
+            "y": 232,
+            "w": 200,
+            "h": 42
+          },
+          {
+            "id": "pull",
+            "type": "page",
+            "label": {
+              "en": "Hit or miss",
+              "ko": "당첨 또는 빗나감"
+            },
+            "note": {
+              "en": "Count updates",
+              "ko": "수 갱신"
+            },
+            "x": 26,
+            "y": 314,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "closed",
+            "type": "page",
+            "label": {
+              "en": "Box closed",
+              "ko": "박스 종료"
+            },
+            "note": {
+              "en": "Restock date shown",
+              "ko": "재입고 날짜 표시"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "counter",
+            "type": "automation",
+            "label": {
+              "en": "Stock counter",
+              "ko": "재고 카운터"
+            },
+            "note": {
+              "en": "Drops on every pull",
+              "ko": "뽑을 때마다 감소"
+            },
+            "x": 352,
+            "y": 315,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "page",
+            "to": "q_left"
+          },
+          {
+            "from": "q_left",
+            "to": "open",
+            "mark": "yes"
+          },
+          {
+            "from": "q_left",
+            "to": "closed",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "open",
+            "to": "pull"
+          },
+          {
+            "from": "pull",
+            "to": "counter",
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Box sell-through rate",
+            "ko": "박스 완판율"
+          },
+          "activity": {
+            "en": "See whether showing what is left helps a box sell out fairly.",
+            "ko": "남은 수를 보여주면 박스가 제대로 완판되는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Count views and pulls",
+              "ko": "재고 조회·뽑기 기록"
+            },
+            "activity": {
+              "en": "Record who saw the count and whether they ripped.",
+              "ko": "재고를 본 사람이 뽑기까지 갔는지 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Live count A/B",
+              "ko": "재고 표시 A/B 비교"
+            },
+            "activity": {
+              "en": "Split boxes into count and no-count for three weeks.",
+              "ko": "박스를 재고 표시 있음·없음으로 나눠 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly stock read",
+              "ko": "주간 재고 리포트"
+            },
+            "activity": {
+              "en": "Post sell-through and closures to Slack each Monday.",
+              "ko": "매주 월요일 완판율과 판매 종료를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Restock email",
+              "ko": "재입고 메일"
+            },
+            "activity": {
+              "en": "Email the stock team boxes that closed early.",
+              "ko": "조기 종료된 박스를 재고 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly stock review",
+              "ko": "월간 재고 리뷰"
+            },
+            "activity": {
+              "en": "Book the monthly stock review on Google Calendar.",
+              "ko": "월간 재고 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    }
+  ]
+}

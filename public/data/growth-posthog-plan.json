@@ -1,0 +1,73 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://jobs.ashbyhq.com/loot-labs/53e00f25-a133-4ec0-831b-c8aa1f93c38a",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "landing_view",
+      "Visitor sees a landing or pack page",
+      "client",
+      "locale,utm_source,utm_campaign,experiment_variant"
+    ],
+    [
+      "signup_start",
+      "Visitor clicks sign up or creates an account",
+      "client",
+      "method,signup_source,experiment_variant"
+    ],
+    [
+      "signup_complete",
+      "New account finishes signup",
+      "server",
+      "signup_source,referral_code"
+    ],
+    [
+      "pack_view",
+      "Visitor opens a pack detail page",
+      "client",
+      "pack_id,brand,price_gems,locale"
+    ],
+    [
+      "first_purchase",
+      "Account completes its first pack order",
+      "server",
+      "pack_id,price_usd,experiment_variant"
+    ],
+    [
+      "repeat_purchase",
+      "Account places a second or later order",
+      "server",
+      "order_count,days_since_first_order,channel"
+    ],
+    [
+      "app_prompt_shown",
+      "Web visitor sees the app install prompt",
+      "client",
+      "prompt_variant,screen"
+    ],
+    [
+      "app_install_complete",
+      "Visitor installs the app and signs in",
+      "server",
+      "prompt_variant,platform"
+    ],
+    [
+      "email_click",
+      "Subscriber clicks a lifecycle email link",
+      "client",
+      "campaign,step,email_index"
+    ],
+    [
+      "creator_code_redemption",
+      "Checkout applies a creator or referral code",
+      "server",
+      "creator_id,code,order_value"
+    ],
+    [
+      "experiment_exposure",
+      "User is assigned to an experiment arm",
+      "client",
+      "experiment_id,variant"
+    ]
+  ]
+}

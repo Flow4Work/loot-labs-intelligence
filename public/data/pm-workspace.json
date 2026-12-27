@@ -1,0 +1,1931 @@
+{
+  "briefing": {},
+  "proposals": [
+    {
+      "id": "odds-first",
+      "topic": {
+        "en": "Pack odds",
+        "ko": "팩 확률"
+      },
+      "title": {
+        "en": "Show pack odds before every rip",
+        "ko": "열기 전에 박스 확률 먼저 보기"
+      },
+      "problem": {
+        "en": "Reviews say odds are not published and hits do not match the ads, so a cold streak feels like a scam.",
+        "ko": "확률이 안 보이고 광고와 결과가 다르다는 후기가 많아, 못 건지면 사기처럼 느껴집니다."
+      },
+      "feature": {
+        "en": "Each box page shows its drop table in dollar bands and how often pulls beat the box price.",
+        "ko": "박스마다 달러 구간별 확률과 박스 가격을 넘긴 뽑기 비율을 먼저 보여줍니다."
+      },
+      "how": [
+        {
+          "en": "Open a box page and read the dollar-band odds before spending gems.",
+          "ko": "젬을 쓰기 전에 박스 페이지에서 달러 구간별 확률을 봅니다."
+        },
+        {
+          "en": "Each band shows its share of pulls and when the numbers were last updated.",
+          "ko": "각 구간에 실제 뽑기 비중과 마지막 갱신 시각을 적습니다."
+        },
+        {
+          "en": "Keep the same table on the result screen so a rip can be checked against it.",
+          "ko": "결과 화면에도 같은 표를 남겨 뽑기 결과를 표와 맞춰 봅니다."
+        }
+      ],
+      "flow": {
+        "en": "Open box → Odds table → Rip → Compare the table",
+        "ko": "박스 열기 → 확률표 → 뽑기 → 표와 비교"
+      },
+      "success": {
+        "en": "First purchase rate",
+        "ko": "첫 구매율"
+      },
+      "validation": {
+        "en": "Odds table A/B · 4 weeks",
+        "ko": "확률표 A/B · 4주"
+      },
+      "planTask": {
+        "id": "pm-odds-first",
+        "en": "Ship the odds table on every box page",
+        "ko": "박스마다 확률표 출시",
+        "kind": "building",
+        "phase": 2,
+        "start": 12,
+        "end": 26,
+        "stepsEn": [
+          "Add the dollar-band drop table and last-updated time to every box page.",
+          "Log each pull into its band so the share stays current."
+        ],
+        "stepsKo": [
+          "모든 박스 페이지에 달러 구간 확률표와 갱신 시각을 붙입니다.",
+          "뽑기 결과를 구간에 기록해 비중을 최신으로 유지합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "States flatly that odds are not published and calls the site a scam.",
+            "ko": "확률이 공개돼 있지 않다며 사기라고 단정한다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a8dedf55210edab6e980c36",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Says pulls do not match the ads, shipping is expensive, and too many commons make it costly to play.",
+            "ko": "뽑기가 광고와 다르고 배송비가 비싸며, 커먼 카드가 많아 이용 비용이 과하다고 말한다."
+          },
+          "source": "Trustpilot · 3/5",
+          "url": "https://www.trustpilot.com/reviews/6a8e11fd714a2cf188b63f78",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Says the odds are worse than most casinos even if the provably fair system is real.",
+            "ko": "공정 증명 시스템이 진짜라 해도 확률은 대부분의 카지노보다 나쁘다고 말한다."
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/reviews/6a9ae0e1ede629fc5b703c65",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Says pull rates are impossible and recommends Rips by Triumph and Rarecandy instead.",
+            "ko": "뽑기 확률이 사실상 불가능하다며 대신 립스 바이 트라이엄프와 레어캔디를 추천한다."
+          },
+          "source": "Google Play · 1/5",
+          "url": "https://play.google.com/store/apps/details?id=gg.mobile.boxed",
+          "domain": "play.google.com",
+          "logo": "/brands/pm/logo-play-google-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Odds table on every box page",
+          "ko": "박스마다 확률표"
+        },
+        "problem": {
+          "en": "Odds are not published and hits do not match the ads.",
+          "ko": "확률이 안 보이고 광고와 결과가 다릅니다."
+        },
+        "opportunity": {
+          "en": "Every box page shows dollar-band odds before you buy.",
+          "ko": "박스마다 젬을 쓰기 전에 달러 구간별 확률을 보여줍니다."
+        },
+        "detail": {
+          "en": "Reviewers posted that odds are not published and hits do not match the ads. With a plain odds table on each box page, they can judge a rip before spending gems.",
+          "ko": "후기에서 확률이 안 보이고 광고와 결과가 다르다는 글이 올라왔습니다. 이에 따라, 박스마다 확률표를 먼저 보여주는 해결책을 통해 젬을 쓰기 전에 판단할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-verified-price.svg",
+      "competitors": [
+        {
+          "name": "Arena Club",
+          "domain": "arenaclub.com",
+          "logo": ""
+        },
+        {
+          "name": "Courtyard",
+          "domain": "courtyard.io",
+          "logo": ""
+        },
+        {
+          "name": "Pullbox",
+          "domain": "pullbox.gg",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Plain odds on every box",
+            "ko": "박스마다 확률 공개"
+          },
+          "sub": {
+            "en": "what the page shows",
+            "ko": "페이지에 보이는 것"
+          },
+          "activity": {
+            "en": "Every box page leads with its drop table in dollar bands, and each pull is logged against it.",
+            "ko": "모든 박스 페이지 맨 위에 달러 구간별 확률표를 두고, 뽑기마다 표와 맞춰 기록합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "drop-table",
+            "name": {
+              "en": "Dollar-band drop table",
+              "ko": "달러 구간 확률표"
+            },
+            "activity": {
+              "en": "Lists each value band and the share of pulls that landed in it.",
+              "ko": "가치 구간마다 실제 뽑기 비중을 적습니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "pull-log",
+            "name": {
+              "en": "Pull log",
+              "ko": "뽑기 기록"
+            },
+            "activity": {
+              "en": "Records every pull into its band and refreshes the share each night.",
+              "ko": "모든 뽑기를 제 구간에 기록하고 매일 밤 비중을 새로 계산합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "result-table",
+            "name": {
+              "en": "Same table on the result",
+              "ko": "결과 화면에도 같은 표"
+            },
+            "activity": {
+              "en": "Shows the same table on the pull result so a player can compare.",
+              "ko": "뽑기 결과 화면에도 같은 표를 띄워 비교하게 합니다."
+            },
+            "icon": "play"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Box pages show the drop table and the pull log.",
+              "ko": "박스 페이지에 확률표와 뽑기 기록을 보여줍니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Odds table · pull log",
+              "ko": "확률표 · 뽑기 기록"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Odds table on the page",
+              "ko": "페이지 속 확률표"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Dollar-band drop table on box pages",
+                  "ko": "박스 페이지 달러 구간 확률표"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Last-updated time on every table",
+                  "ko": "확률표마다 갱신 시각 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Pull log that refreshes the share",
+                  "ko": "비중을 갱신하는 뽑기 기록"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · per-card hit rates",
+                  "ko": "나중 · 카드별 당첨 확률"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Do visitors who see the table buy their first box more often?",
+              "ko": "확률표를 본 방문자가 첫 박스를 더 자주 살까요?"
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "First purchase rate",
+              "ko": "첫 구매율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Table view → purchase",
+              "ko": "확률표 조회 → 구매"
+            },
+            "cardDesc": {
+              "en": "Share of table viewers who buy.",
+              "ko": "확률표를 본 사람 중 첫 구매 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "First purchase rate from box pages",
+                  "ko": "박스 페이지 첫 구매율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with pages without the table",
+                  "ko": "확률표 없는 페이지와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · bounce rate on box pages",
+                  "ko": "가드레일 · 박스 페이지 이탈률"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on box pages for four weeks.",
+              "ko": "박스 페이지에서 4주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Odds table A/B · 4 weeks",
+              "ko": "확률표 A/B · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Box page A/B",
+              "ko": "박스 페이지 A/B"
+            },
+            "cardDesc": {
+              "en": "Four weeks, box pages only.",
+              "ko": "4주, 박스 페이지에서만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add the table to half of box pages",
+                  "ko": "박스 페이지 절반에 확률표 추가"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track table views and rips",
+                  "ko": "확률표 조회·뽑기 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if first purchases beat control",
+                  "ko": "첫 구매율이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "An odds table can confuse players.",
+              "ko": "확률표가 유저를 혼란스럽게 할 수 있음."
+            },
+            "fix": {
+              "en": "Use dollar bands, not long card lists.",
+              "ko": "긴 카드 목록 대신 달러 구간으로 씁니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Rare hits sell out and odds shift.",
+              "ko": "희귀 카드가 소진되면 확률이 달라짐."
+            },
+            "fix": {
+              "en": "Show the last-updated time on every table.",
+              "ko": "확률표마다 갱신 시각을 표시합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 434,
+        "outcome": {
+          "en": "Before spending gems, a player sees the box drop table in dollar bands; every pull is logged against that table so the numbers stay current.",
+          "ko": "젬을 쓰기 전에 박스의 달러 구간별 확률표를 보고, 모든 뽑기는 같은 표에 기록되어 숫자가 최신으로 유지됩니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Read the odds first",
+              "ko": "확률표 먼저 보기"
+            },
+            "description": {
+              "en": "A box page leads with its drop table: each dollar band and the share of pulls that landed in it.",
+              "ko": "박스 페이지 맨 위에 달러 구간별 확률과 그 구간에 들어간 뽑기 비중을 보여줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Rip with the table in view",
+              "ko": "표를 보며 뽑기"
+            },
+            "description": {
+              "en": "The player spends gems to open the box, and the result screen shows the same table with the pull placed in its band.",
+              "ko": "플레이어가 젬을 써서 박스를 열면, 결과 화면에 같은 표와 함께 이번 뽑기가 어느 구간인지 표시합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "The table stays current",
+              "ko": "표를 최신으로 유지"
+            },
+            "description": {
+              "en": "Every pull is logged into its band, so the page refreshes the share and the last-updated time each night.",
+              "ko": "모든 뽑기를 구간에 기록해 페이지가 매일 밤 비중과 갱신 시각을 새로 계산합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "box",
+            "type": "page",
+            "label": {
+              "en": "Box page",
+              "ko": "박스 페이지"
+            },
+            "note": {
+              "en": "Drop table on top",
+              "ko": "맨 위에 확률표"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_open",
+            "type": "logic",
+            "label": {
+              "en": "Table looks fair?",
+              "ko": "표를 보고 결정?"
+            },
+            "note": {
+              "en": "Player decides",
+              "ko": "유저가 판단"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "rip",
+            "type": "action",
+            "label": {
+              "en": "Rip the box",
+              "ko": "박스 열기"
+            },
+            "note": {
+              "en": "Spend gems",
+              "ko": "젬 사용"
+            },
+            "x": 61,
+            "y": 245,
+            "w": 200,
+            "h": 42
+          },
+          {
+            "id": "result",
+            "type": "page",
+            "label": {
+              "en": "Result screen",
+              "ko": "결과 화면"
+            },
+            "note": {
+              "en": "Same table shown",
+              "ko": "같은 표 표시"
+            },
+            "x": 26,
+            "y": 340,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "skip",
+            "type": "page",
+            "label": {
+              "en": "Leave the page",
+              "ko": "페이지 떠남"
+            },
+            "note": {
+              "en": "No gems spent",
+              "ko": "젬 소비 없음"
+            },
+            "x": 352,
+            "y": 232,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "odds",
+            "type": "automation",
+            "label": {
+              "en": "Odds refresh",
+              "ko": "확률 갱신"
+            },
+            "note": {
+              "en": "Each night from pulls",
+              "ko": "매일 밤 뽑기 기록으로"
+            },
+            "x": 352,
+            "y": 341,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "box",
+            "to": "q_open"
+          },
+          {
+            "from": "q_open",
+            "to": "rip",
+            "mark": "yes"
+          },
+          {
+            "from": "q_open",
+            "to": "skip",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "rip",
+            "to": "result"
+          },
+          {
+            "from": "result",
+            "to": "odds",
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "First purchase rate",
+            "ko": "첫 구매율"
+          },
+          "activity": {
+            "en": "See whether the odds table turns more first-time visitors into buyers.",
+            "ko": "확률표가 첫 방문자를 구매자로 더 많이 바꾸는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Table views and rips",
+              "ko": "확률표 조회·뽑기 기록"
+            },
+            "activity": {
+              "en": "Record who opened the odds table and whether they ripped.",
+              "ko": "확률표를 연 사람이 뽑기까지 갔는지 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Odds table A/B",
+              "ko": "확률표 A/B 비교"
+            },
+            "activity": {
+              "en": "Split box pages into table and no-table for four weeks.",
+              "ko": "박스 페이지를 표 있음·없음으로 나눠 4주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly odds read",
+              "ko": "주간 확률 리포트"
+            },
+            "activity": {
+              "en": "Post table views and first purchases to Slack every Monday.",
+              "ko": "매주 월요일 확률표 조회와 첫 구매를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Odds review digest",
+              "ko": "확률 후기 요약 메일"
+            },
+            "activity": {
+              "en": "Email new odds reviews to the team each week.",
+              "ko": "확률 관련 새 후기를 매주 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly odds review",
+              "ko": "월간 확률 리뷰"
+            },
+            "activity": {
+              "en": "Book the monthly odds review on Google Calendar.",
+              "ko": "월간 확률 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unlock-cost",
+      "topic": {
+        "en": "Free-box wins",
+        "ko": "무료 박스 당첨"
+      },
+      "title": {
+        "en": "Show the unlock cost on every win",
+        "ko": "당첨 순간 잠금 조건 보여주기"
+      },
+      "problem": {
+        "en": "Free-box hits stay locked until 500 gems are bought, and reviews say nothing said so before the pull.",
+        "ko": "무료 박스 당첨은 젬 500개를 사야 풀리는데, 열기 전에 그 조건을 본 적이 없다는 후기가 있습니다."
+      },
+      "feature": {
+        "en": "Every free-box win states the 500-gem unlock rule on the spot, with a progress bar toward it.",
+        "ko": "무료 박스 당첨 화면에 500젬 잠금 규칙과 진행률을 바로 보여줍니다."
+      },
+      "how": [
+        {
+          "en": "On a free-box win, show the 500-gem unlock rule in the same frame as the card.",
+          "ko": "무료 박스 당첨 화면에 카드와 함께 500젬 잠금 규칙을 띄웁니다."
+        },
+        {
+          "en": "Add a progress bar of gems bought toward unlocking every free-box item.",
+          "ko": "무료 박스 아이템 잠금이 풀릴 때까지 산 젬 진행률을 보여줍니다."
+        },
+        {
+          "en": "Let players keep the card in a Binder until they choose to unlock it.",
+          "ko": "잠금을 풀기 전까지는 바인더에 카드를 보관하게 합니다."
+        }
+      ],
+      "flow": {
+        "en": "Free box → Win → Unlock rule shown → Buy or keep",
+        "ko": "무료 박스 → 당첨 → 잠금 규칙 → 구매 또는 보관"
+      },
+      "success": {
+        "en": "First gem purchase",
+        "ko": "첫 젬 구매"
+      },
+      "validation": {
+        "en": "Unlock label A/B · 3 weeks",
+        "ko": "잠금 안내 A/B · 3주"
+      },
+      "planTask": {
+        "id": "pm-unlock-cost",
+        "en": "Show the gem unlock rule on free-box wins",
+        "ko": "무료 박스 당첨에 잠금 규칙 표시",
+        "kind": "building",
+        "phase": 2,
+        "start": 10,
+        "end": 22,
+        "stepsEn": [
+          "Add the unlock rule and gem progress bar to every free-box win.",
+          "Link the bar to the gem purchase page."
+        ],
+        "stepsKo": [
+          "무료 박스 당첨 화면에 잠금 규칙과 젬 진행률을 붙입니다.",
+          "진행률에서 젬 구매 페이지로 바로 연결합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Says the free signup box never mentions that a win costs 500 gems to unlock before it can be sold or withdrawn.",
+            "ko": "가입 무료 박스에서 젬이 아닌 카드는 판매·출금 전에 500젬을 내야 잠금 해제된다는 점을 알려주지 않는다며 허위 광고라고 주장한다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6ae18b69d5d7fa670eb50760",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Warns that the free starter pack cannot be cashed out until a certain amount of diamonds is purchased.",
+            "ko": "무료 시작 팩은 일정량의 다이아를 구매하기 전까지 현금화할 수 없다고 경고한다."
+          },
+          "source": "Trustpilot · 3/5",
+          "url": "https://www.trustpilot.com/reviews/6a8e18eaae3cc2eb9b446910",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Says the reward boxes now return only cents where they used to return a couple of dollars.",
+            "ko": "보상 박스에서 예전엔 몇 달러짜리 카드가 나왔는데 이제는 25센트짜리가 최고라며 관두라고 말한다."
+          },
+          "source": "App Store · 1/5",
+          "url": "https://apps.apple.com/us/app/boxed-tcg-sports-card-packs/id6780631823",
+          "domain": "apps.apple.com",
+          "logo": "/brands/pm/logo-apps-apple-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Unlock cost on every free-box win",
+          "ko": "무료 당첨 잠금 조건 표시"
+        },
+        "problem": {
+          "en": "Free-box hits stay locked until 500 gems are bought.",
+          "ko": "무료 박스 당첨은 젬 500개를 사야 풀립니다."
+        },
+        "opportunity": {
+          "en": "The unlock rule and gem progress sit on the win itself.",
+          "ko": "당첨 화면에 잠금 규칙과 젬 진행률을 같이 보여줍니다."
+        },
+        "detail": {
+          "en": "On Trustpilot, a player said the free-box win never mentioned the 500-gem unlock. With the rule and a bar on the win, they can see the cost before buying.",
+          "ko": "무료 박스 당첨에 500젬 잠금 규칙이 안내되지 않았다는 후기가 있었습니다. 이에 따라, 당첨 화면에 잠금 규칙과 진행률을 보여주는 해결책을 통해 젬을 사기 전에 조건을 알 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "Courtyard",
+          "domain": "courtyard.io",
+          "logo": ""
+        },
+        {
+          "name": "Arena Club",
+          "domain": "arenaclub.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "No surprise unlock cost",
+            "ko": "뜻밖의 잠금 비용 없음"
+          },
+          "sub": {
+            "en": "what the win shows",
+            "ko": "당첨 화면에 보이는 것"
+          },
+          "activity": {
+            "en": "Every free-box win names the 500-gem unlock rule and shows how close the player is to it.",
+            "ko": "무료 박스 당첨마다 500젬 잠금 규칙과 얼마나 왔는지 보여줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "unlock-rule",
+            "name": {
+              "en": "Unlock rule on the win",
+              "ko": "당첨 화면에 잠금 규칙"
+            },
+            "activity": {
+              "en": "Shows the 500-gem rule on the same screen as the card.",
+              "ko": "카드와 같은 화면에 500젬 규칙을 보여줍니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "gem-progress",
+            "name": {
+              "en": "Gem progress bar",
+              "ko": "젬 진행률 막대"
+            },
+            "activity": {
+              "en": "Tracks gems bought toward unlocking every free-box item.",
+              "ko": "무료 박스 아이템 잠금 해제까지 산 젬을 추적합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "binder-keep",
+            "name": {
+              "en": "Keep it in a Binder",
+              "ko": "바인더에 보관"
+            },
+            "activity": {
+              "en": "Holds the card safely until the player unlocks it.",
+              "ko": "잠금을 풀 때까지 카드를 안전하게 보관합니다."
+            },
+            "icon": "file"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Free-box wins show the unlock rule and a gem progress bar.",
+              "ko": "무료 박스 당첨에 잠금 규칙과 젬 진행률을 보여줍니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Unlock rule · progress bar",
+              "ko": "잠금 규칙 · 진행률"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Rule on the win screen",
+              "ko": "당첨 화면 속 규칙"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Unlock rule on every free-box win",
+                  "ko": "모든 무료 박스 당첨에 잠금 규칙"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Gem progress bar",
+                  "ko": "젬 진행률 막대"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Keep-in-Binder option",
+                  "ko": "바인더 보관 선택"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · notice on the box page too",
+                  "ko": "나중 · 박스 페이지에도 미리 안내"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Do free-box winners buy gems when the rule is shown?",
+              "ko": "잠금 규칙을 본 무료 박스 당첨자가 젬을 더 자주 살까요?"
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "First gem purchase",
+              "ko": "첫 젬 구매"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Win view → first gems",
+              "ko": "당첨 → 첫 젬 구매"
+            },
+            "cardDesc": {
+              "en": "Share of winners who buy.",
+              "ko": "당첨자 중 첫 구매 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "First gem purchase from free-box wins",
+                  "ko": "무료 박스 당첨의 첫 젬 구매율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with wins without the label",
+                  "ko": "안내 없는 무료 박스와 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · support tickets about locks",
+                  "ko": "가드레일 · 잠금 관련 문의 수"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on new accounts for three weeks.",
+              "ko": "신규 계정에서 3주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Unlock label A/B · 3 weeks",
+              "ko": "잠금 안내 A/B · 3주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "New-account A/B",
+              "ko": "신규 계정 A/B"
+            },
+            "cardDesc": {
+              "en": "Three weeks, new accounts only.",
+              "ko": "3주, 신규 계정에서만."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Add the label to half of new accounts",
+                  "ko": "신규 계정 절반에 잠금 안내 추가"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track win views and gem purchases",
+                  "ko": "당첨 조회·젬 구매 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if first gem purchases beat control",
+                  "ko": "첫 젬 구매가 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Players may read it as a paywall.",
+              "ko": "규칙을 유료 장벽으로 느낄 수 있음."
+            },
+            "fix": {
+              "en": "Explain that the card is kept safe meanwhile.",
+              "ko": "그동안 카드는 안전하게 보관된다고 설명합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Label crowds the win screen.",
+              "ko": "당첨 화면이 복잡해질 수 있음."
+            },
+            "fix": {
+              "en": "Keep it to one line and one bar.",
+              "ko": "한 줄과 막대 하나로 줄입니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 434,
+        "outcome": {
+          "en": "A free-box winner sees the 500-gem unlock rule and a progress bar on the win screen, then chooses to buy gems or keep the card in a Binder.",
+          "ko": "무료 박스 당첨 화면에서 500젬 잠금 규칙과 진행률을 보고, 젬을 사거나 바인더에 보관할 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Win from the free box",
+              "ko": "무료 박스 당첨"
+            },
+            "description": {
+              "en": "A new account opens its free box and the win screen shows the card together with the unlock rule.",
+              "ko": "새 계정이 무료 박스를 열면 당첨 화면에 카드와 잠금 규칙이 함께 나옵니다."
+            }
+          },
+          {
+            "title": {
+              "en": "See the gem progress",
+              "ko": "젬 진행률 확인"
+            },
+            "description": {
+              "en": "A bar shows gems bought so far and how many more unlock every free-box item.",
+              "ko": "막대가 지금까지 산 젬과 잠금 해제까지 남은 양을 보여줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Buy gems or keep it safe",
+              "ko": "젬 구매 또는 안전 보관"
+            },
+            "description": {
+              "en": "The player buys gems to unlock the card, or keeps it in a Binder until then.",
+              "ko": "젬을 사서 잠금을 풀거나, 그때까지 바인더에 카드를 보관합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "free",
+            "type": "page",
+            "label": {
+              "en": "Free box",
+              "ko": "무료 박스"
+            },
+            "note": {
+              "en": "New account",
+              "ko": "새 계정"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "win",
+            "type": "page",
+            "label": {
+              "en": "Win screen",
+              "ko": "당첨 화면"
+            },
+            "note": {
+              "en": "Card + unlock rule",
+              "ko": "카드 + 잠금 규칙"
+            },
+            "x": 26,
+            "y": 108,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q_buy",
+            "type": "logic",
+            "label": {
+              "en": "Buy 500 gems?",
+              "ko": "500젬 구매?"
+            },
+            "note": {
+              "en": "Player decides",
+              "ko": "유저가 결정"
+            },
+            "x": 55,
+            "y": 216,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "unlocked",
+            "type": "page",
+            "label": {
+              "en": "Item unlocked",
+              "ko": "잠금 해제"
+            },
+            "note": {
+              "en": "Sell or ship",
+              "ko": "판매·배송 가능"
+            },
+            "x": 26,
+            "y": 340,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "keep",
+            "type": "page",
+            "label": {
+              "en": "Keep in a Binder",
+              "ko": "바인더에 보관"
+            },
+            "note": {
+              "en": "Still locked",
+              "ko": "잠금 유지"
+            },
+            "x": 352,
+            "y": 224,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "progress",
+            "type": "automation",
+            "label": {
+              "en": "Gem counter",
+              "ko": "젬 카운터"
+            },
+            "note": {
+              "en": "Gems bought so far",
+              "ko": "지금까지 산 젬"
+            },
+            "x": 352,
+            "y": 341,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "free",
+            "to": "win"
+          },
+          {
+            "from": "win",
+            "to": "q_buy"
+          },
+          {
+            "from": "q_buy",
+            "to": "unlocked",
+            "mark": "yes"
+          },
+          {
+            "from": "q_buy",
+            "to": "keep",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "unlocked",
+            "to": "progress",
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "First gem purchase",
+            "ko": "첫 젬 구매"
+          },
+          "activity": {
+            "en": "See whether the unlock rule turns free-box winners into first buyers.",
+            "ko": "잠금 규칙이 무료 박스 당첨자를 첫 구매자로 바꾸는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Unlock views and purchases",
+              "ko": "잠금 안내 조회·구매 기록"
+            },
+            "activity": {
+              "en": "Record who saw the rule and whether they bought gems.",
+              "ko": "규칙을 본 사람이 젬을 샀는지 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Unlock label A/B",
+              "ko": "잠금 안내 A/B 비교"
+            },
+            "activity": {
+              "en": "Split new accounts into label and no-label for three weeks.",
+              "ko": "신규 계정을 안내 있음·없음으로 나눠 3주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly unlock read",
+              "ko": "주간 잠금 리포트"
+            },
+            "activity": {
+              "en": "Post unlock views and first gem purchases to Slack each Monday.",
+              "ko": "매주 월요일 잠금 안내 조회와 첫 젬 구매를 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Unlock complaint digest",
+              "ko": "잠금 불만 요약 메일"
+            },
+            "activity": {
+              "en": "Email new unlock complaints to the team each week.",
+              "ko": "잠금 관련 새 불만을 매주 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly unlock review",
+              "ko": "월간 잠금 리뷰"
+            },
+            "activity": {
+              "en": "Book the monthly unlock review on Google Calendar.",
+              "ko": "월간 잠금 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ship-truth",
+      "topic": {
+        "en": "Shipping",
+        "ko": "배송"
+      },
+      "title": {
+        "en": "Track every slab from rip to door",
+        "ko": "뽑은 카드 배송을 끝까지 추적"
+      },
+      "problem": {
+        "en": "Reviews describe bent cards, wrong labels and months of waiting, so a win feels lost before it arrives.",
+        "ko": "카드가 휘거나 라벨이 잘못돼 몇 달을 기다렸다는 후기가 있어, 당첨이 도착 전에 불안해집니다."
+      },
+      "feature": {
+        "en": "Each shipment shows step dates, a packing photo and a near-mint or replace promise.",
+        "ko": "배송 단계와 날짜, 포장 사진, 니어민트 보장 또는 교체 약속을 보여줍니다."
+      },
+      "how": [
+        {
+          "en": "After a rip, open Ship and see the queue, the pack date and the delivery date.",
+          "ko": "뽑은 뒤 배송을 열면 대기 순번과 포장일·도착 예정일이 보입니다."
+        },
+        {
+          "en": "When it is packed, the card photo and condition are posted to the same page.",
+          "ko": "포장되면 카드 사진과 상태를 같은 페이지에 올립니다."
+        },
+        {
+          "en": "If the card is not near-mint on arrival, one tap sends a replacement claim.",
+          "ko": "도착한 카드가 니어민트가 아니면 버튼 한 번으로 교체를 신청합니다."
+        }
+      ],
+      "flow": {
+        "en": "Rip → Request ship → Step and dates → Card arrives",
+        "ko": "뽑기 → 배송 신청 → 단계·날짜 → 카드 도착"
+      },
+      "success": {
+        "en": "Repeat purchase rate",
+        "ko": "재구매율"
+      },
+      "validation": {
+        "en": "Tracker A/B · 4 weeks",
+        "ko": "배송 추적 A/B · 4주"
+      },
+      "planTask": {
+        "id": "pm-ship-truth",
+        "en": "Ship the shipment tracker with condition photos",
+        "ko": "포장 사진 포함 배송 추적 출시",
+        "kind": "building",
+        "phase": 2,
+        "start": 16,
+        "end": 34,
+        "stepsEn": [
+          "Add step dates, a packing photo and a claim button to the shipment page.",
+          "Log each step as the fulfillment center moves the card."
+        ],
+        "stepsKo": [
+          "배송 페이지에 단계별 날짜·포장 사진·교체 신청 버튼을 붙입니다.",
+          "풀필먼트에서 카드가 움직일 때마다 단계를 기록합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Reports cards arriving bent because the packaging was inadequate.",
+            "ko": "포장이 허술해 카드가 휘어져 온 상태로 도착했다고 전한다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6adc1ad90f7758a78ebfefe1",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Says a shipment was mislabelled and returned to sender after a month of waiting, with two slabs still outstanding.",
+            "ko": "배송 라벨이 잘못돼 한 달을 기다린 끝에 반송됐고 슬라브 두 개도 아직 받지 못했다고 전한다."
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/reviews/6b2984e933bc62d4f23c5c7c",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Says withdrawn cards are not Near Mint per TCG guidelines and replacements arrived equally beaten up.",
+            "ko": "출금한 카드가 TCG 기준 니어민트가 아니고 교체 카드도 똑같이 상태가 나빴다고 말한다."
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/reviews/6ad7eacdb891791e6222012f",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Complains about under-1% hits, expensive shipping, and waiting up to two months for a shipment to start.",
+            "ko": "당첨 확률이 1%도 안 되고 배송비가 비싸며, 배송 시작까지 최대 두 달을 기다렸다고 주장한다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a985d762131e6c08dec271b",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Tracked shipping with a photo",
+          "ko": "사진으로 보는 배송 추적"
+        },
+        "problem": {
+          "en": "Bent cards, wrong labels and months of waiting.",
+          "ko": "휘어 온 카드, 잘못된 라벨, 몇 달의 대기."
+        },
+        "opportunity": {
+          "en": "Step dates, a packing photo and a replace promise.",
+          "ko": "단계별 날짜·포장 사진·교체 약속을 보여줍니다."
+        },
+        "detail": {
+          "en": "On Trustpilot, players said cards arrived bent, mislabelled or months late. With step dates and a packing photo, they can follow a win all the way to the door.",
+          "ko": "트러스트파일럿에서 카드가 휘거나 라벨이 틀린 채 오고 몇 달 걸렸다는 후기가 있었습니다. 이에 따라, 단계와 사진을 보여주는 해결책을 통해 당첨 카드를 집까지 추적할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-rocket.svg",
+      "competitors": [
+        {
+          "name": "Whatnot",
+          "domain": "whatnot.com",
+          "logo": ""
+        },
+        {
+          "name": "Courtyard",
+          "domain": "courtyard.io",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "A win that arrives as won",
+            "ko": "당첨 그대로 도착"
+          },
+          "sub": {
+            "en": "from pack to door",
+            "ko": "포장에서 문 앞까지"
+          },
+          "activity": {
+            "en": "Every shipment shows a date for each step, a photo at packing and what happens if the card arrives damaged.",
+            "ko": "배송마다 단계별 날짜와 포장 사진, 카드가 상해서 오면 어떻게 되는지 보여줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "step-dates",
+            "name": {
+              "en": "Step dates on the shipment",
+              "ko": "배송 단계별 날짜"
+            },
+            "activity": {
+              "en": "Shows queue, pack and delivery dates as they change.",
+              "ko": "대기·포장·도착 날짜가 바뀔 때마다 보여줍니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "pack-photo",
+            "name": {
+              "en": "Photo at packing",
+              "ko": "포장 사진"
+            },
+            "activity": {
+              "en": "Posts the card photo and its condition before it leaves.",
+              "ko": "출고 전 카드 사진과 상태를 올립니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "replace-claim",
+            "name": {
+              "en": "Near-mint or replace",
+              "ko": "니어민트 아니면 교체"
+            },
+            "activity": {
+              "en": "Lets a player claim a replacement in one tap on arrival.",
+              "ko": "도착 후 버튼 한 번으로 교체를 신청하게 합니다."
+            },
+            "icon": "shield"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Shipments show step dates, a photo and a replace promise.",
+              "ko": "모든 배송에 단계별 날짜·포장 사진·교체 약속을 표시합니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Step dates · photo · replace",
+              "ko": "단계 날짜 · 사진 · 교체"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Shipment page",
+              "ko": "배송 페이지"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Step dates on every shipment",
+                  "ko": "모든 배송에 단계별 날짜"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Packing photo and condition",
+                  "ko": "포장 사진과 카드 상태"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-tap replacement claim",
+                  "ko": "버튼 한 번 교체 신청"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Later · live carrier map",
+                  "ko": "나중 · 실시간 배송 지도"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Do tracked shipments bring players back to rip again?",
+              "ko": "추적 배송을 받은 플레이어가 다시 뽑을까요?"
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Repeat purchase rate",
+              "ko": "재구매율"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Delivery → repeat purchase",
+              "ko": "배송 완료 → 재구매"
+            },
+            "cardDesc": {
+              "en": "Share of delivered players who buy again.",
+              "ko": "배송받은 사람 중 재구매 비율."
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Repeat purchase rate after a delivery",
+                  "ko": "배송 후 재구매율"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Compared with untracked shipments",
+                  "ko": "추적 없는 배송과 비교"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Guardrail · replacement claim rate",
+                  "ko": "가드레일 · 교체 신청 비율"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "A/B on shipments for four weeks.",
+              "ko": "배송에서 4주 동안 A/B로 확인합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "Tracker A/B · 4 weeks",
+              "ko": "추적 A/B · 4주"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Shipment A/B",
+              "ko": "배송 A/B"
+            },
+            "cardDesc": {
+              "en": "Four weeks, both claim types.",
+              "ko": "4주, 두 신청 유형 모두."
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show the tracker to half of shipments",
+                  "ko": "배송 절반에 추적 페이지 적용"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track steps, delivery and claims",
+                  "ko": "단계·도착·교체 신청 계측"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if repeat purchases beat control",
+                  "ko": "재구매율이 대조군을 넘으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Fulfillment cannot keep dates.",
+              "ko": "풀필먼트가 날짜를 못 지킬 수 있음."
+            },
+            "fix": {
+              "en": "Show a new date the moment it slips.",
+              "ko": "밀리는 즉시 새 날짜를 보여줍니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Photos reveal hits before opening.",
+              "ko": "사진이 뽑기 전 정보를 노출할 수 있음."
+            },
+            "fix": {
+              "en": "Photo is taken only after packing.",
+              "ko": "사진은 포장 후에만 찍습니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 516,
+        "outcome": {
+          "en": "After a rip, the shipment page shows a date for each step and a packing photo; if the card does not arrive near-mint, a replacement claim takes one tap.",
+          "ko": "뽑은 뒤 배송 페이지에서 단계별 날짜와 포장 사진을 보고, 카드가 니어민트로 오지 않으면 버튼 한 번으로 교체를 신청합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Request the shipment",
+              "ko": "배송 신청"
+            },
+            "description": {
+              "en": "From the inventory the player picks the cards to ship and sees the queue and expected dates.",
+              "ko": "인벤토리에서 배송할 카드를 고르면 대기 순번과 예상 날짜가 보입니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Follow the step dates",
+              "ko": "단계별 날짜 확인"
+            },
+            "description": {
+              "en": "When the card is packed, a photo and its condition are posted, and each step updates its date on the same page.",
+              "ko": "카드가 포장되면 사진과 상태가 올라오고, 같은 페이지에서 단계마다 날짜가 바뀝니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Arrive near-mint or replace",
+              "ko": "니어민트 도착 또는 교체"
+            },
+            "description": {
+              "en": "If the card is not near-mint on arrival, one tap opens a claim and a replacement ships.",
+              "ko": "도착한 카드가 니어민트가 아니면 버튼 한 번으로 교체를 신청합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "request",
+            "type": "action",
+            "label": {
+              "en": "Request a shipment",
+              "ko": "배송 신청"
+            },
+            "note": {
+              "en": "Pick the cards",
+              "ko": "카드 선택"
+            },
+            "x": 61,
+            "y": 0,
+            "w": 200,
+            "h": 42
+          },
+          {
+            "id": "q_ready",
+            "type": "logic",
+            "label": {
+              "en": "Ready to pack?",
+              "ko": "포장 가능?"
+            },
+            "note": {
+              "en": "Stock confirmed",
+              "ko": "재고 확인"
+            },
+            "x": 55,
+            "y": 82,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "packed",
+            "type": "page",
+            "label": {
+              "en": "Packed with a photo",
+              "ko": "사진과 함께 포장"
+            },
+            "note": {
+              "en": "Condition recorded",
+              "ko": "상태 기록"
+            },
+            "x": 26,
+            "y": 206,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "transit",
+            "type": "page",
+            "label": {
+              "en": "On the way",
+              "ko": "배송 중"
+            },
+            "note": {
+              "en": "Step date shown",
+              "ko": "단계별 날짜 표시"
+            },
+            "x": 26,
+            "y": 314,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "arrived",
+            "type": "page",
+            "label": {
+              "en": "Arrives near-mint",
+              "ko": "니어민트로 도착"
+            },
+            "note": {
+              "en": "Or replaced",
+              "ko": "아니면 교체"
+            },
+            "x": 26,
+            "y": 422,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "pending",
+            "type": "page",
+            "label": {
+              "en": "Still in the queue",
+              "ko": "대기 중"
+            },
+            "note": {
+              "en": "New date shown",
+              "ko": "새 날짜 안내"
+            },
+            "x": 352,
+            "y": 206,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "tracker",
+            "type": "automation",
+            "label": {
+              "en": "Step tracker",
+              "ko": "배송 단계 추적"
+            },
+            "note": {
+              "en": "Date at each step",
+              "ko": "단계마다 날짜"
+            },
+            "x": 352,
+            "y": 423,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "request",
+            "to": "q_ready"
+          },
+          {
+            "from": "q_ready",
+            "to": "packed",
+            "mark": "yes"
+          },
+          {
+            "from": "q_ready",
+            "to": "pending",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "packed",
+            "to": "transit"
+          },
+          {
+            "from": "transit",
+            "to": "arrived"
+          },
+          {
+            "from": "arrived",
+            "to": "tracker",
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Repeat purchase rate",
+            "ko": "재구매율"
+          },
+          "activity": {
+            "en": "See whether a tracked, protected shipment brings players back for another rip.",
+            "ko": "추적되고 보호된 배송이 다시 뽑기로 이어지는지 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "track-log",
+            "name": {
+              "en": "Shipment steps and claims",
+              "ko": "배송 단계·교체 신청 기록"
+            },
+            "activity": {
+              "en": "Record each step, delivery and claim.",
+              "ko": "단계·도착·교체 신청을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "track-ab",
+            "name": {
+              "en": "Tracker A/B",
+              "ko": "추적 A/B 비교"
+            },
+            "activity": {
+              "en": "Split shipments into tracked and plain for four weeks.",
+              "ko": "배송을 추적 있음·없음으로 나눠 4주 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "track-slack",
+            "name": {
+              "en": "Weekly shipping read",
+              "ko": "주간 배송 리포트"
+            },
+            "activity": {
+              "en": "Post delivery times and claims to Slack every Monday.",
+              "ko": "매주 월요일 배송 기간과 교체 신청을 Slack에 올립니다."
+            },
+            "integration": "slack"
+          },
+          {
+            "id": "track-gmail",
+            "name": {
+              "en": "Fulfillment summary email",
+              "ko": "풀필먼트 요약 메일"
+            },
+            "activity": {
+              "en": "Email the fulfillment team late shipments each week.",
+              "ko": "지연 배송을 매주 풀필먼트 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "track-calendar",
+            "name": {
+              "en": "Monthly shipping review",
+              "ko": "월간 배송 리뷰"
+            },
+            "activity": {
+              "en": "Book the monthly shipping review on Google Calendar.",
+              "ko": "월간 배송 리뷰 일정을 Google Calendar에 잡습니다."
+            },
+            "integration": "calendar"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "brand": "Loot Labs",
+    "role": "Growth Marketer",
+    "roleKo": "그로스 마케터",
+    "updatedAt": "2026-12-26",
+    "roleFocus": [
+      {
+        "en": "Signup to first purchase: the box page, the odds and the gem unlock rule",
+        "ko": "가입에서 첫 구매까지: 박스 페이지·확률·젬 잠금 규칙"
+      },
+      {
+        "en": "Trust signals that lift first purchase and repeat rip: odds, shipping and support",
+        "ko": "첫 구매와 재구매를 올리는 신뢰 신호: 확률·배송·상담"
+      },
+      {
+        "en": "Experiments measured on CAC, LTV and conversion",
+        "ko": "CAC·LTV·전환으로 측정하는 실험"
+      }
+    ],
+    "facts": [
+      {
+        "en": "Loot Labs builds BOXED (boxed.gg), a digital pack-opening platform where gems (about $0.01 each) open boxes with published drop tables for real raw or graded cards from a US fulfillment center.",
+        "ko": "Loot Labs는 디지털 팩 오픈 플랫폼 BOXED(boxed.gg)를 운영합니다. 유저는 젬(1개≈$0.01)을 써서 드랍 테이블이 공개된 박스를 열고, 미국 풀필먼트의 실제 카드를 받습니다."
+      },
+      {
+        "en": "BOXED claims 1M+ collectors, 145K+ Discord members and 60,000+ cards in its US fulfillment center; boxed.gg drew 1.75M visits in November 2026, down 13.7% month over month.",
+        "ko": "BOXED는 컬렉터 100만+, 디스코드 14.5만+, 미국 풀필먼트 카드 6만 장+를 보유한다고 밝힙니다. boxed.gg 방문은 2026년 11월 약 175만으로 전월 대비 13.7% 줄었습니다."
+      },
+      {
+        "en": "Items from the free signup box cannot be sold back or withdrawn until the player has bought at least 500 gems; the rule is written in the help centre, not on the box.",
+        "ko": "무료 가입 박스 아이템은 젬을 500개 이상 구매해야 판매·출금할 수 있습니다. 이 규칙은 박스가 아니라 헬프센터에 적혀 있습니다."
+      },
+      {
+        "en": "Pricing: gems cost about $0.01 each; Plus is $24.98/mo (2,500 gems) and Pro is $49.98/mo (5,000 gems). Cards ship to 22 destinations and shipping is paid in gems.",
+        "ko": "가격: 젬 1개는 약 $0.01이고 Plus는 월 $24.98(2,500젬), Pro는 월 $49.98(5,000젬)입니다. 카드는 22개국으로 배송되며 배송비는 젬으로 냅니다."
+      },
+      {
+        "en": "Trustpilot shows 4.5 from 1,676 reviews; the App Store shows 4.8 from 407 ratings; Google Play shows 4.6 from 663 reviews. On Trustpilot 25 of the 37 collected recent reviews are 1-2 stars.",
+        "ko": "트러스트파일럿은 1,676개 리뷰에 4.5점, 앱스토어는 407개 평가에 4.8점, 구글 플레이는 663개 리뷰에 4.6점입니다. 최근 수집한 37개 트러스트파일럿 리뷰 중 25개가 1~2점입니다."
+      },
+      {
+        "en": "boxed.gg returns HTTP 403 Region Blocked to visitors outside its listed countries with no explanation or next step, and lootlabs.com is a parked domain lander.",
+        "ko": "boxed.gg는 허용 국가 밖 방문자에게 설명도 다음 안내도 없이 HTTP 403 Region Blocked만 보여주고, lootlabs.com은 도메인 파킹 페이지입니다."
+      },
+      {
+        "en": "The Growth Marketer role splits time 50/50 between growing BOXED profitably and launching the next consumer product, and is measured on CAC, LTV and conversion.",
+        "ko": "그로스 마케터 역할은 BOXED의 수익성 있는 성장과 차기 소비자 제품 런칭에 50대 50으로 시간을 쓰며, CAC·LTV·전환으로 성과를 냅니다."
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-23",
+  "source": "https://lootlabs.xyz/",
+  "sourceRead": "2026-12-23T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 30000000,
+  "perkOpens": 1000000,
+  "registeredUsers": 30000000,
+  "livePerks": 145000,
+  "monthlyVisitors": 1750000,
+  "monthlyOpens": 0,
+  "catalogueCount": 10,
+  "top": [
+    [
+      "pokemon 30th anniversary",
+      96370
+    ],
+    [
+      "boxed gg",
+      6520
+    ],
+    [
+      "boxed",
+      6340
+    ],
+    [
+      "packz",
+      7470
+    ],
+    [
+      "boxed.gg",
+      850
+    ]
+  ],
+  "issues": [
+    {
+      "id": "parent-domain-parked",
+      "severity": "high",
+      "url": "https://www.lootlabs.com/",
+      "title": "lootlabs.com, the parent brand domain, is a parked GoDaddy lander",
+      "titleKo": "모회사 도메인 lootlabs.com이 GoDaddy 파킹 페이지로 떠 있습니다",
+      "reproduce": "Open https://lootlabs.com (or http://lootlabs.com) in a browser.",
+      "reproduceKo": "브라우저에서 https://lootlabs.com 을 엽니다.",
+      "observed": "lootlabs.com answers with a 114-byte page that sets window.location.href='/lander'. /lander loads window.LANDER_SYSTEM='PW' and scripts from img1.wsimg.com/parking-lander, i.e. a GoDaddy domain-parking lander. The real company site is lootlabs.xyz (linked from the Ashby job posting and from the GeekWire story).",
+      "observedKo": "lootlabs.com은 '/lander'로 이동시키는 114바이트 페이지를 반환합니다. /lander는 window.LANDER_SYSTEM='PW'와 img1.wsimg.com/parking-lander 스크립트를 불러오는 GoDaddy 도메인 파킹 랜더입니다. 실제 회사 사이트는 lootlabs.xyz이며, Ashby 채용 페이지와 GeekWire 기사에서 이 주소로 연결됩니다.",
+      "impact": "Anyone typing the company name (candidates, creators, investors, journalists) lands on a parked ad page instead of the brand. It leaks trust at the exact moment a growth marketer is trying to recruit creators, affiliates and hires, and splits link equity between lootlabs.com, lootlabs.xyz and boxed.gg.",
+      "impactKo": "회사명을 입력하는 지원자·크리에이터·투자자·기자가 브랜드가 아니라 파킹 광고 페이지에 도착합니다. 크리에이터와 어필리에이트, 채용 후보를 끌어들이는 순간에 신뢰가 새고, 링크 권위가 lootlabs.com·lootlabs.xyz·boxed.gg로 분산됩니다.",
+      "recommendation": "301-redirect lootlabs.com to lootlabs.xyz (or to a /company page) and point the brand domain at the same content; keep one canonical domain for the parent brand.",
+      "recommendationKo": "lootlabs.com을 lootlabs.xyz(또는 /company 페이지)로 301 리다이렉트하고, 모회사 브랜드 도메인을 하나로 통일하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "geo-block-403-bare",
+      "severity": "high",
+      "url": "https://boxed.gg/",
+      "title": "Non-US visitors get a bare '403 Region Blocked' with no explanation or next step",
+      "titleKo": "한국 등 일부 지역 방문자는 안내도 없는 '403 Region Blocked'만 보게 됩니다",
+      "reproduce": "From a Korea IP address request https://boxed.gg/ (also returns 403 through the repl fetch). Compare with Vaneform's site profile of the same URL.",
+      "reproduceKo": "한국 IP에서 https://boxed.gg/ 에 접속합니다(repl fetch로도 403). 같은 URL에 대한 Vaneform 사이트 프로필과 비교합니다.",
+      "observed": "The response is HTTP 403 with a 3.4 KB body reading 'Region Blocked' - no region list, no link to the help center or lootlabs.xyz, no email capture, no reference code. Vaneform's own crawl records HTTP 202, 2.0 KiB page size, word count 0 and 0 links, so third-party SEO/traffic tools see an empty page too.",
+      "observedKo": "응답은 HTTP 403, 본문 3.4KB의 'Region Blocked' 텍스트뿐입니다. 허용 지역 안내, 헬프센터·lootlabs.xyz 링크, 이메일 수집, 오류 코드가 모두 없습니다. Vaneform의 자체 크롤도 HTTP 202·2.0KiB·단어 수 0·링크 0으로 기록해, 제3자 SEO·트래픽 도구에도 빈 페이지로 보입니다.",
+      "impact": "Every blocked visitor - international collectors, creators outside the shipping list, press, and candidates - hits a dead end. App stores are limited to US/CA/UK/AU/NZ per the help center, so the web should be the top-of-funnel landing surface for everyone else; instead search snippets and any shared BOXED link open to an error. Vaneform's 5.2% search share and its 'word count 0' profile show how little crawlable surface the site exposes.",
+      "impactKo": "차단된 모든 방문자(해외 컬렉터, 배송 지역 밖 크리에이터, 기자, 지원자)가 막다른 길을 만납니다. 헬프센터에 따르면 앱은 미국·캐나다·영국·호주·뉴질랜드만 지원하므로 나머지 지역의 상단 퍼널은 웹이어야 하는데, 검색 스니펫이나 공유된 BOXED 링크는 오류 페이지로 열립니다. Vaneform의 검색 비중 5.2%와 '단어 수 0' 프로필은 사이트가 크롤링 가능한 표면을 거의 노출하지 않는다는 점을 보여줍니다.",
+      "recommendation": "Replace the bare 403 with a branded region page that says where BOXED is available, links to the Help Center and offers a waitlist/email capture; and make at least read-only marketing pages (box listings, provably-fair explainer, help articles) crawlable from allowed regions so SEO and AI answer engines can index them.",
+      "recommendationKo": "403 대신 이용 가능 지역 안내, 헬프센터 링크, 웨이트리스트 이메일 수집을 담은 브랜드 페이지를 띄우세요. 또한 박스 목록·공정성 설명·헬프 문서 같은 읽기 전용 마케팅 페이지는 크롤링이 가능하도록 열어 SEO와 AI 검색 노출을 확보하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "subscription-pricing-not-public",
+      "severity": "medium",
+      "url": "https://helpdesk.boxed.gg/en/articles/15890986-subscriptions-tiers-billing-cancelling",
+      "title": "Subscription tiers and prices are documented only in the help center, behind a geo-blocked app",
+      "titleKo": "구독 티어와 가격이 헬프센터 문서에만 있고, 공개 가격 페이지가 없습니다",
+      "reproduce": "Logged out, look for a public pricing page. The only public comparison of tiers is the help article 'Subscriptions: tiers, billing & cancelling'. Read its tier table and the line about where the perks list lives.",
+      "reproduceKo": "로그아웃 상태에서 공개 가격 페이지를 찾아봅니다. 티어 비교가 공개된 곳은 'Subscriptions: tiers, billing & cancelling' 헬프 문서뿐입니다. 티어 표와 혜택 목록 위치를 다루는 문장을 읽어봅니다.",
+      "observed": "Four tiers are listed with gem allotments and weekly Exchange allowances (Plus $24.98 / 2,500 gems / 1 exchange; Pro $49.98 / 5,000 / 2; Ultimate $199.98 / 20,000 / 3; Founder $300 / 30,000 / 5). The article adds that 'The full list of perks attached to each tier is shown on the subscription page when you subscribe, and that page is always the authoritative version.' No public pricing page was retrievable (boxed.gg is geo-blocked; the App Store listing shows no subscription prices).",
+      "observedKo": "문서에는 젬 지급량과 주간 Exchange 한도까지 네 티어가 표로 정리되어 있습니다(Plus $24.98/2,500젬/주 1회, Pro $49.98/5,000/2회, Ultimate $199.98/20,000/3회, Founder $300/30,000/5회). 다만 '티어별 혜택 전체 목록은 구독 시 구독 페이지에 표시되며 그 페이지가 항상 권위 있는 버전'이라고 안내합니다. 공개 가격 페이지는 확보하지 못했습니다(boxed.gg 지역 차단, 앱 스토어 목록에도 구독 가격 미표기).",
+      "impact": "Comparison shoppers, creators evaluating an affiliate deal, and search/AI answer engines cannot see what BOXED's subscription costs or includes. 'boxed subscription price' intent lands on a support doc, and the biggest LTV lever (subscription) has no shareable sales page.",
+      "impactKo": "비교 구매자, 어필리에이트 조건을 따지는 크리에이터, 검색·AI 답변이 BOXED 구독의 가격과 혜택을 볼 수 없습니다. 'boxed subscription price' 검색 의도는 지원 문서로 떨어지고, LTV의 핵심 레버인 구독에는 공유할 수 있는 판매 페이지가 없습니다.",
+      "recommendation": "Publish a public /pricing page with all four tiers, gem allotments, Exchange allowances and perks, with FAQ schema; link it from the Help Center article and the app listings.",
+      "recommendationKo": "네 티어의 젬 지급량, Exchange 한도, 혜택을 모두 담은 공개 /pricing 페이지를 FAQ 스키마와 함께 만들고 헬프 문서와 앱 목록에서 연결하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "app-web-subscription-gap",
+      "severity": "medium",
+      "url": "https://helpdesk.boxed.gg/en/articles/18332925-the-boxed-mobile-app-what-s-included-and-what-s-different",
+      "title": "Mobile app cannot sell subscriptions; several growth features are web-only",
+      "titleKo": "모바일 앱에서는 구독을 살 수 없고, 성장 기능 상당수가 웹 전용입니다",
+      "reproduce": "Open the help article 'The BOXED mobile app: what's included and what's different' and read the Website/App feature table.",
+      "reproduceKo": "헬프 문서 'The BOXED mobile app: what's included and what's different'의 웹/앱 기능 표를 확인합니다.",
+      "observed": "The table marks 'Buying a subscription', 'Affiliate Program', 'Gem Missions + Watch4Gems', 'Hop or Drop', 'XP Boost purchases', 'Crypto withdrawals' and the 'CS2 category' as Website only; push notifications and 'Flash Packs' are App only. The article also says the app is available in the US, Canada, the UK, Australia and New Zealand and is 18+.",
+      "observedKo": "표에서 '구독 구매', '어필리에이트 프로그램', 'Gem Missions + Watch4Gems', 'Hop or Drop', 'XP 부스트 구매', '암호화폐 출금', 'CS2 카테고리'가 웹 전용으로 표시되고, 푸시 알림과 'Flash Packs'는 앱 전용입니다. 앱은 미국·캐나다·영국·호주·뉴질랜드에서 18세 이상만 쓸 수 있다고 안내합니다.",
+      "impact": "The November 2026 apps cannot take a subscription (no App Store/Play billing SKU) and affiliates cannot onboard from the app, so the web-to-app funnel the job posting names as a growth lever has a revenue hole at the top: a user acquired on mobile must go back to the browser to pay monthly.",
+      "impactKo": "2026년 11월 출시된 앱은 구독 결제가 없고 앱에서 어필리에이트 가입도 불가능합니다. 채용 공고가 성장 레버로 꼽는 'web to app' 퍼널의 수익 지점이 비어 있어, 모바일로 유입된 유저가 월 구독을 하려면 다시 브라우저로 돌아가야 합니다.",
+      "recommendation": "Ship in-app subscription purchase with StoreKit/Play Billing and parity for the affiliate dashboard, XP boosts and missions; keep only crypto/CS2 flows on web for compliance.",
+      "recommendationKo": "StoreKit·Play Billing을 붙여 앱 내 구독 결제를 열고, 어필리에이트 대시보드·XP 부스트·미션까지 앱과 웹 기능을 맞추세요. 암호화폐·CS2 흐름만 규제상 웹에 두면 됩니다.",
+      "screenshot": null
+    },
+    {
+      "id": "app-store-listing-mismatch",
+      "severity": "low",
+      "url": "https://play.google.com/store/apps/details?id=gg.mobile.boxed",
+      "title": "Same app has different names, age labels and ad flags across App Store and Google Play",
+      "titleKo": "같은 앱인데 앱스토어와 구글 플레이의 이름·연령 등급·광고 표기가 다릅니다",
+      "reproduce": "Compare the App Store listing (id6780631823) with the Google Play listing (gg.mobile.boxed); both are by Loot Labs Inc.",
+      "reproduceKo": "앱스토어(id6780631823)와 구글 플레이(gg.mobile.boxed)의 같은 앱(Loot Labs Inc.) 목록을 나란히 봅니다.",
+      "observed": "App Store: 'BOXED: TCG & Sports Card Packs', subtitle 'Rip Sealed, Slabs & Singles', 4.8 with 407 ratings, 18+, Shopping category (also games/card), 13.9 MB. Google Play: 'BOXEDGG', 4.6 with 663 reviews, 'Mature 17+', 'Contains ads', 'Cash Rewards', 'In-App Purchases', 10K+ downloads.",
+      "observedKo": "앱스토어: 'BOXED: TCG & Sports Card Packs', 부제 'Rip Sealed, Slabs & Singles', 4.8점·407개, 18세 이상, Shopping 카테고리(게임·카드 포함), 13.9MB. 구글 플레이: 'BOXEDGG', 4.6점·663개, 'Mature 17+', 'Contains ads', 'Cash Rewards', 'In-App Purchases', 다운로드 1만+.",
+      "impact": "App-store optimization and brand recall split between BOXED and BOXEDGG, and the 'Contains ads' badge and 'Cash Rewards' tag on Play add a gambling/ads vibe to a product that already carries a Trustpilot reputation risk. 10K+ downloads against 1.75M monthly web visits shows the app is still a small slice of the funnel.",
+      "impactKo": "앱스토어 검색 노출과 브랜드 인지가 BOXED와 BOXEDGG로 갈리고, 플레이의 'Contains ads' 배지와 'Cash Rewards' 태그는 이미 트러스트파일럿 평판 리스크가 있는 제품에 광고·도박 느낌을 더합니다. 월 웹 방문 175만 대비 다운로드 1만+는 앱이 아직 퍼널의 작은 조각임을 보여줍니다.",
+      "recommendation": "Use one name and subtitle on both stores ('BOXED: TCG & Sports Card Packs'), remove the ads flag if no ads run, and align age-rating messaging.",
+      "recommendationKo": "두 스토어의 이름과 부제를 'BOXED: TCG & Sports Card Packs'로 통일하고, 광고가 없다면 ads 플래그를 제거하며 연령 등급 문구를 맞추세요.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "boxes opened",
+      "labelKo": "열린 박스 수",
+      "display": "30M+",
+      "value": 30000000,
+      "sourceUrl": "https://pressreleases.triplepointpr.com/2025/01/22/boxed-gg-professional-sports-authenticator-and-shroud-partner-for-st-jude-fragathon-fundraiser-watch-the-livestream-on-january-31",
+      "quote": "over 200,000 registered users who have opened more than 30M boxes"
+    },
+    {
+      "label": "collectors served",
+      "labelKo": "서빙한 컬렉터 수",
+      "display": "1M+",
+      "value": 1000000,
+      "sourceUrl": "https://lootlabs.xyz/",
+      "quote": "our flagship product BOXED.GG is a growing community nexus for collectors, with over 1M collectors and over 145K users in our Discord community"
+    },
+    {
+      "label": "Discord members",
+      "labelKo": "디스코드 멤버",
+      "display": "145K+",
+      "value": 145000,
+      "sourceUrl": "https://jobs.ashbyhq.com/loot-labs/53e00f25-a133-4ec0-831b-c8aa1f93c38a",
+      "quote": "We've served 1M collectors and foster an active community of over 145k+ Discord members."
+    },
+    {
+      "label": "cards in US fulfillment center",
+      "labelKo": "미국 풀필먼트 보유 카드",
+      "display": "60,000+",
+      "value": 60000,
+      "sourceUrl": "https://apps.apple.com/us/app/boxed-tcg-sports-card-packs/id6780631823",
+      "quote": "backed by 60,000+ raw singles and graded slabs in our US fulfillment center, sourced from local card shops, show vendors, fellow collectors, and trusted partners"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "boxes opened",
+    "registeredUsersKo": "열린 박스 수",
+    "perkOpensEn": "collectors served",
+    "perkOpensKo": "서빙한 컬렉터 수",
+    "livePerksEn": "Discord members",
+    "livePerksKo": "디스코드 멤버",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

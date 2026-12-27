@@ -1,0 +1,111 @@
+{
+  "collectedAt": "2026-12-23",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/boxed-gg",
+  "crosscheck": "https://www.similarweb.com/website/boxed.gg/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 2027000,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 1750000,
+      "mom": -13.66
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      52.2
+    ],
+    [
+      "Social",
+      "소셜",
+      16.6
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      11.7
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      5.6
+    ],
+    [
+      "Search",
+      "검색",
+      5.2
+    ],
+    [
+      "Referrals",
+      "추천(레퍼럴)",
+      4.3
+    ],
+    [
+      "Email",
+      "이메일",
+      3.9
+    ],
+    [
+      "Affiliate",
+      "어필리에이트",
+      0.5
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0.1
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      89.8
+    ],
+    [
+      "Canada",
+      "캐나다",
+      3.9
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      2.7
+    ],
+    [
+      "Australia",
+      "호주",
+      1
+    ],
+    [
+      "New Zealand",
+      "뉴질랜드",
+      0.9
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 309,
+    "pagesPerVisit": 10.39,
+    "bounceRate": 19.08
+  },
+  "funnelSource": "https://jobs.ashbyhq.com/loot-labs/53e00f25-a133-4ec0-831b-c8aa1f93c38a",
+  "terms": "https://helpdesk.boxed.gg/en/articles/15890986-subscriptions-tiers-billing-cancelling",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/lootlabs.xyz/overview/"
+  },
+  "targets": {
+    "visits": 2500000,
+    "bounceRate": 35,
+    "referralAI": 8
+  },
+  "baselineVisits": 1750000
+}
